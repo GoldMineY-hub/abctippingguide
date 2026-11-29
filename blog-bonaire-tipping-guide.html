@@ -295,7 +295,7 @@
 .m-toc a{color:var(--sea-dark);text-decoration:none;font-weight:600}
 @media(max-width:760px){.m-toc{display:block}}
 </style>
-<style>.toc-item{font-size:15px !important;padding:8px 18px !important;color:#374151 !important}@media(min-width:761px){.article-sidebar{max-height:calc(100vh - 90px);overflow-y:auto;scrollbar-width:thin;padding-bottom:8px}}</style>
+<style>.toc-item{font-size:15px !important;padding:8px 18px !important;color:#374151 !important}@media(min-width:761px){.article-layout{align-items:stretch !important}.article-sidebar{position:static !important;align-self:stretch}.toc-sticky{position:sticky;top:80px;z-index:2}}</style>
 </head>
 <body>
 
@@ -498,26 +498,7 @@
 
   <!-- SIDEBAR -->
   <aside class="article-sidebar">
-      <div class="sidebar-card">
-      <div class="sidebar-card-header">
-        <div class="sidebar-card-label">Contents</div>
-        <div class="sidebar-card-title">Jump to section</div>
-      </div>
-      <div class="sidebar-card-body toc">
-        <a href="#currency" class="toc-item">Currency in Bonaire</a>
-        <a href="#divemasters" class="toc-item">Tipping dive masters</a>
-        <a href="#shorediving" class="toc-item">Shore diving tips</a>
-        <a href="#boatdives" class="toc-item">Boat dives</a>
-        <a href="#restaurants" class="toc-item">Restaurants</a>
-        <a href="#gasstation" class="toc-item">Gas station tip</a>
-        <a href="#hotels" class="toc-item">Hotels</a>
-        <a href="#watersports" class="toc-item">Watersports instructors</a>
-        <a href="#tours" class="toc-item">Taxis and tours</a>
-        <a href="#europeans" class="toc-item">European visitors</a>
-        <a href="#practical" class="toc-item">Practical tips</a>
-        <a href="#faq" class="toc-item">FAQ</a>
-      </div>
-    </div>
+      
 
     <div class="sidebar-cta">
       <div class="sidebar-cta-icon">🤿</div>
@@ -540,7 +521,27 @@
         <div class="sidebar-item"><span class="sidebar-item-key">Updated</span><span class="sidebar-item-val">Nov 2026</span></div>
       </div>
     </div>
-  </aside>
+      <div class="sidebar-card toc-sticky">
+      <div class="sidebar-card-header">
+        <div class="sidebar-card-label">Contents</div>
+        <div class="sidebar-card-title">Jump to section</div>
+      </div>
+      <div class="sidebar-card-body toc">
+        <a href="#currency" class="toc-item">Currency in Bonaire</a>
+        <a href="#divemasters" class="toc-item">Tipping dive masters</a>
+        <a href="#shorediving" class="toc-item">Shore diving tips</a>
+        <a href="#boatdives" class="toc-item">Boat dives</a>
+        <a href="#restaurants" class="toc-item">Restaurants</a>
+        <a href="#gasstation" class="toc-item">Gas station tip</a>
+        <a href="#hotels" class="toc-item">Hotels</a>
+        <a href="#watersports" class="toc-item">Watersports instructors</a>
+        <a href="#tours" class="toc-item">Taxis and tours</a>
+        <a href="#europeans" class="toc-item">European visitors</a>
+        <a href="#practical" class="toc-item">Practical tips</a>
+        <a href="#faq" class="toc-item">FAQ</a>
+      </div>
+    </div>
+    </aside>
 
 </div>
 

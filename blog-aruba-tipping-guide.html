@@ -589,25 +589,53 @@
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <svg width="28" height="28" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0">
-        <rect width="34" height="34" rx="9" fill="#0099aa"/>
-        <path d="M5 22 Q8.5 17 12 22" stroke="#f07b3f" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-        <path d="M11 18 Q15 12 19 18" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-        <path d="M17 22 Q21.5 17 26 22" stroke="#f7a800" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-        <line x1="5" y1="25" x2="29" y2="25" stroke="rgba(255,255,255,0.3)" stroke-width="1.2" stroke-linecap="round"/>
-      </svg>
-      <span class="footer-name">ABC Tipping Guide</span>
+<style>
+.site-footer{background:#0d1b2a;margin:0;padding:0;text-align:left;font-family:inherit}
+.site-footer,.site-footer *{box-sizing:border-box}
+.site-footer .sf-inner{max-width:1100px;margin:0 auto;padding:44px 28px 40px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.site-footer .sf-left{display:flex;flex-direction:column;gap:10px;flex:0 0 340px;min-width:0}
+.site-footer .sf-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.site-footer .sf-name{font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:700;color:#fff;white-space:nowrap}
+.site-footer .sf-desc{font-size:14px;color:rgba(255,255,255,.85);line-height:1.6;margin:0}
+.site-footer .sf-right{display:flex;flex-direction:column;gap:10px;align-items:flex-end;flex:1;min-width:0}
+.site-footer .sf-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:15px}
+.site-footer .sf-links a{color:#fff;text-decoration:none;font-weight:600}
+.site-footer .sf-links a:hover{text-decoration:underline}
+.site-footer .sf-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end;font-size:14px;color:rgba(255,255,255,.85)}
+.site-footer .sf-dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.45);flex-shrink:0;display:inline-block}
+.site-footer .sf-note{font-size:13px;color:rgba(255,255,255,.8);text-align:right;max-width:460px;line-height:1.55;margin:0}
+@media(max-width:760px){.site-footer .sf-inner{flex-direction:column;align-items:flex-start;gap:22px;padding:36px 18px}.site-footer .sf-left{flex:none;width:100%}.site-footer .sf-right{align-items:flex-start;width:100%}.site-footer .sf-links,.site-footer .sf-meta{justify-content:flex-start}.site-footer .sf-note{text-align:left}}
+@media print{.site-footer{display:none}}
+</style>
+<footer class="site-footer">
+  <div class="sf-inner">
+    <div class="sf-left">
+      <a class="sf-brand" href="/">
+        <svg width="30" height="30" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0" aria-hidden="true">
+          <rect width="34" height="34" rx="9" fill="#0099aa"/>
+          <path d="M5 22 Q8.5 17 12 22" stroke="#f07b3f" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <path d="M11 18 Q15 12 19 18" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <path d="M17 22 Q21.5 17 26 22" stroke="#f7a800" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <line x1="5" y1="25" x2="29" y2="25" stroke="rgba(255,255,255,0.3)" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="sf-name">ABC Tipping Guide</span>
+      </a>
+      <p class="sf-desc">The most complete tipping guide for Aruba, Bonaire and Curaçao. Calculate tips instantly, understand service charge rules, and travel the ABC Islands with confidence.</p>
     </div>
-    <p class="footer-description">The most complete tipping guide for Aruba, Bonaire and Curaçao. Calculate tips instantly and travel with confidence.</p>
-    <div class="footer-meta">
-      <span>abctippingguide.com</span>
-      <span class="footer-dot"></span>
-      <span>Aruba · Bonaire · Curaçao</span>
+    <div class="sf-right">
+      <nav class="sf-links" aria-label="Footer">
+        <a href="/">Tip calculator</a><span class="sf-dot"></span>
+        <a href="/blog-aruba-tipping-guide">Aruba</a><span class="sf-dot"></span>
+        <a href="/blog-bonaire-tipping-guide">Bonaire</a><span class="sf-dot"></span>
+        <a href="/blog-curacao-tipping-guide">Curaçao</a><span class="sf-dot"></span>
+        <a href="/blog">All guides</a><span class="sf-dot"></span>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <div class="sf-meta">
+        <span>Last updated November 2026</span><span class="sf-dot"></span><span>abctippingguide.com</span>
+      </div>
+      <p class="sf-note">Amounts in USD unless converted. Exchange rates: 1 AWG = $0.56 &middot; 1 XCG = $0.56 (both pegged to the US dollar). Information is for guidance only and may vary.</p>
     </div>
-    <div class="footer-note">Information is for guidance only and may vary. Last updated November 2026. <a href="/privacy" style="color:inherit">Privacy</a></div>
   </div>
 </footer>
 

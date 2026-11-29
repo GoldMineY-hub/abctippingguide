@@ -11,6 +11,7 @@ const PAGES_TO_CACHE = [
   '/blog-bonaire-tipping-guide.html',
   '/blog-curacao-tipping-guide.html',
   '/privacy.html',
+  '/favicon.svg',
   '/manifest.json',
 ];
 

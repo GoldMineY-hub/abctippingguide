@@ -436,7 +436,7 @@
     <div class="intro-text">
       <h2>Tipping in the ABC Islands</h2>
       <p>Aruba, Bonaire and Curaçao each have their own tipping customs. While a gratuity is never legally required, it is an important part of the local service economy and is expected in most tourist-facing situations. Getting it right shows respect for the people who make your holiday special.</p>
-      <p>The most important habit to develop: <strong>always check your bill for a service charge</strong> before leaving anything extra. In Curaçao, a 10–15% charge is often included as <em>servicio</em>. In Aruba it is rarely included, so tipping 15–20% is expected. Bonaire is more relaxed, but cash tips matter deeply, especially for dive masters.</p>
+      <p>The most important habit to develop: <strong>always check your bill for a service charge</strong> before leaving anything extra. In Curaçao, a 10–15% charge is often included as <em>servicio</em>. In Aruba some restaurants add about 15%; when there is none, tipping 15–20% is expected. Bonaire is more relaxed, but cash tips matter deeply, especially for dive masters.</p>
       <p>All three islands accept US dollars for tips. Carry small $1 and $5 bills and you will always be prepared.</p>
     </div>
     <div class="intro-callout">
@@ -486,7 +486,7 @@
           </div>
           <div class="island-context-stat">
             <span class="island-context-stat-key">Service charge</span>
-            <span class="island-context-stat-val">Rarely included</span>
+            <span class="island-context-stat-val">Sometimes (~15%)</span>
           </div>
           <div class="island-context-stat">
             <span class="island-context-stat-key">Currency</span>
@@ -501,7 +501,7 @@
       <div class="island-context-card-body">
         <h3>Tipping in Aruba</h3>
         <p>Aruba is the most tourism-oriented of the three islands and has adopted US-style tipping norms. Most restaurants do <strong>not</strong> include a service charge, so tipping 15–20% after a sit-down meal is expected. At high-end restaurants, 18–20% is standard.</p>
-        <p>Taxi drivers operate without meters. Negotiate the fare upfront, then tip 10–15% on top. Hotel housekeeping should receive $2–5 per day, left daily rather than at checkout. Card tip lines are common, but cash tips ensure your server receives the full amount directly.</p>
+        <p>Taxis have no meters but fixed fares by destination; ask the fare before you get in, then tip 10–15% for good service. Hotel housekeeping should receive $2–5 per day, left daily rather than at checkout. Card tip lines are common, but cash tips ensure your server receives the full amount directly.</p>
         <p><a href="/blog-aruba-tipping-guide" style="color:var(--sea-dark);font-weight:700">Read the full Aruba tipping guide &rarr;</a></p>
       </div>
     </div>
@@ -754,8 +754,8 @@ const ISLANDS = {
     ],
     insights: [
       { icon: '🏨', text: 'All-inclusive resorts: tip $2–5/day housekeeping, $1–2 per drink at pool bar.' },
-      { icon: '🍽️', text: 'High-end restaurants expect 18–20%. Service charge rarely included, so tip is expected.' },
-      { icon: '🚕', text: 'Taxis: no meter system, negotiate fare upfront. Then tip 10–15% on top.' },
+      { icon: '🍽️', text: 'High-end restaurants expect 18–20%. Some add a ~15% service charge, shared among all staff; check the bill.' },
+      { icon: '🚕', text: 'Taxis: no meters, fixed fares by destination. Tip 10–15% or round up.' },
       { icon: '💳', text: 'Card tip lines are common. Leave cash if you want staff to actually receive it.' },
     ],
     categories: ['All', 'Dining', 'Transport', 'Hotel', 'Activities'],
@@ -764,7 +764,7 @@ const ISLANDS = {
       { cat: 'Dining', scenario: 'Restaurant (service charge included)', sub: 'Check bill for "service"', amount: '5–10% extra', when: 'Exceptional service only', notes: 'Service charge is usually 10–15%' },
       { cat: 'Dining', scenario: 'Bars & Cafés', sub: 'Per drink or tab total', amount: '$1–2/drink or 10–15%', when: 'End of drink/tab', notes: '' },
       { cat: 'Dining', scenario: 'Food Delivery', sub: '', amount: '10–15% or $3–5', when: 'On delivery', notes: '' },
-      { cat: 'Transport', scenario: 'Taxi', sub: 'Negotiate fare upfront', amount: '10–15% or round up', when: 'End of ride', notes: 'Pre-negotiated fares are common' },
+      { cat: 'Transport', scenario: 'Taxi', sub: 'Fixed fares, no meter', amount: '10–15% or round up', when: 'End of ride', notes: 'Ask the fare before you get in' },
       { cat: 'Hotel', scenario: 'Hotel Housekeeping', sub: 'Leave daily, not at checkout', amount: '$2–5/day', when: 'Each morning', notes: 'Daily tipping ensures the right person gets it' },
       { cat: 'Hotel', scenario: 'Bellhop', sub: 'Per bag handled', amount: '$1–2/bag', when: 'On delivery', notes: '' },
       { cat: 'Hotel', scenario: 'Concierge', sub: 'For special requests only', amount: '$5–20', when: 'After service', notes: 'Restaurant bookings, tours, hard-to-get tickets' },

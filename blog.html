@@ -210,6 +210,44 @@
 }
 </script>
 <style>.blog-card-thumb img.abc-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.blog-card-thumb{min-height:160px}</style>
+<style>
+.blog-main{max-width:1120px}
+.bl-section{margin:0 0 56px}
+.bl-head{margin:0 0 22px}
+.bl-head h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,3vw,30px);color:var(--text);margin:0 0 6px}
+.bl-head p{font-size:16px;color:#4b5563;margin:0}
+.bl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.bl-card{background:#fff;border:1.5px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s,border-color .15s}
+.bl-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.12);border-color:var(--sea)}
+.bl-thumb{position:relative;aspect-ratio:3/2;background:#e0f5f7;overflow:hidden}
+.bl-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.bl-card:hover .bl-thumb img{transform:scale(1.04)}
+.bl-tag{position:absolute;left:14px;top:14px;padding:5px 12px;border-radius:100px;font-size:13px;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.bl-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.bl-title{font-family:'Playfair Display',Georgia,serif;font-size:22px;line-height:1.25;margin:0 0 10px;color:var(--text)}
+.bl-ex{font-size:15.5px;line-height:1.6;color:#374151;margin:0 0 16px;flex:1}
+.bl-chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:0}
+.bl-chips li{font-size:13px;font-weight:600;background:var(--sea-light);color:var(--sea-dark);padding:4px 10px;border-radius:8px}
+.bl-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);padding-top:14px;font-size:13.5px;color:#4b5563}
+.bl-read{font-weight:700;color:var(--sea-dark)}
+.bl-table-wrap{overflow-x:auto;border:1.5px solid var(--border);border-radius:18px;background:#fff}
+.bl-table{width:100%;border-collapse:collapse;font-size:16px;min-width:620px}
+.bl-table th,.bl-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--border)}
+.bl-table tbody tr:last-child th,.bl-table tbody tr:last-child td{border-bottom:none}
+.bl-table thead th{background:#003d4f;color:#fff;font-size:16px}
+.bl-table thead a{color:#fff;text-decoration:none}
+.bl-table thead a:hover{text-decoration:underline}
+.bl-table tbody th{font-weight:600;color:var(--text);width:30%}
+.bl-table tbody td{color:#374151}
+.bl-table tbody tr:nth-child(even){background:#fafaf8}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.bl-qs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.bl-qs a{display:flex;justify-content:space-between;align-items:center;gap:10px;height:100%;padding:16px 18px;background:#fff;border:1.5px solid var(--border);border-radius:14px;color:var(--text);text-decoration:none;font-size:15.5px;font-weight:600;line-height:1.4;transition:border-color .15s,background .15s}
+.bl-qs a:hover{border-color:var(--sea);background:var(--sea-light)}
+.bl-qs a span{color:var(--sea);flex-shrink:0}
+@media(max-width:900px){.bl-grid,.bl-qs{grid-template-columns:1fr}.bl-title{font-size:20px}}
+@media(min-width:601px) and (max-width:900px){.bl-grid{grid-template-columns:1fr 1fr}.bl-qs{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 
@@ -261,77 +299,62 @@
 <!-- MAIN CONTENT -->
 <main class="blog-main">
 
-  <!-- CATEGORY FILTER -->
-  <div class="category-filter-wrap">
-    <div class="category-filter-label">Filter by category</div>
-    <div class="category-filter">
-      <button class="cat-btn active" onclick="filterCat('all')">🗺️ All guides <span class="cat-count">3</span></button>
-      <button class="cat-btn" onclick="filterCat('island')">🏝️ Island guides <span class="cat-count">3</span></button>
+  <section class="bl-section">
+    <div class="bl-head">
+      <h2>Island guides</h2>
+      <p>One complete guide per island, checked against official tourism and consumer sources.</p>
     </div>
-  </div>
-
-  <!-- ISLAND GUIDES SECTION -->
-  <div class="blog-section-group show" id="section-island" data-cat="island">
-    <h2 class="blog-section-title">Island Guides</h2>
-    <p class="blog-section-desc">Complete tipping guides for each island. Everything you need before you travel, in one place.</p>
-    <div class="blog-grid">
-
-      <a href="/blog-aruba-tipping-guide" class="blog-card blog-card-featured">
-        <div class="blog-card-thumb blog-card-thumb-aruba">
-          <img class="abc-thumb" src="/images/aruba-palm-beach-600.webp" width="600" height="315" alt="Palm Beach, Aruba" loading="lazy" decoding="async">
-        </div>
-        <div class="blog-card-body">
-          <div class="blog-card-tags">
-            <span class="blog-card-tag tag-aruba">🌴 Aruba</span>
-            <span class="blog-card-tag tag-guide">Island Guide</span>
-          </div>
-          <div class="blog-card-title">Do You Tip in Aruba? 2026 Tipping Guide</div>
-          <div class="blog-card-excerpt">Aruba has the most American-style tipping culture of all three islands. This guide covers restaurants, all-inclusive resorts, taxis, hotels and tours. Know exactly what to tip before you arrive.</div>
-          <div class="blog-card-footer">
-            <span>Updated November 2026</span>
-            <span class="blog-card-read">Read guide →</span>
-          </div>
+    <div class="bl-grid">
+      <a href="/blog-aruba-tipping-guide" class="bl-card">
+        <div class="bl-thumb"><img src="/images/aruba-palm-beach-800.webp" srcset="/images/aruba-palm-beach-600.webp 600w, /images/aruba-palm-beach-800.webp 800w" sizes="(max-width: 900px) 92vw, 360px" width="800" height="533" alt="Palm Beach, Aruba" loading="eager" decoding="async"><span class="bl-tag tag-aruba">🌴 Aruba</span></div>
+        <div class="bl-body">
+          <h3 class="bl-title">Do You Tip in Aruba?</h3>
+          <p class="bl-ex">US-style tipping: restaurants, all-inclusive resorts, fixed-fare taxis and cruise stops.</p>
+          <ul class="bl-chips"><li>Restaurants 15–20%</li><li>Taxi 10–15%</li><li>USD welcome</li></ul>
+          <div class="bl-foot"><span>Updated Nov 2026 &middot; 9 min read</span><span class="bl-read">Read guide &rarr;</span></div>
         </div>
       </a>
-
-      <a href="/blog-bonaire-tipping-guide" class="blog-card">
-        <div class="blog-card-thumb blog-card-thumb-bonaire">
-          <img class="abc-thumb" src="/images/bonaire-aerial-600.webp" width="600" height="315" alt="Bonaire from above" loading="lazy" decoding="async">
-        </div>
-        <div class="blog-card-body">
-          <div class="blog-card-tags">
-            <span class="blog-card-tag tag-bonaire">🤿 Bonaire</span>
-            <span class="blog-card-tag tag-guide">Island Guide</span>
-          </div>
-          <div class="blog-card-title">Do You Tip in Bonaire? 2026 Guide for Divers and Tourists</div>
-          <div class="blog-card-excerpt">Bonaire's tipping culture is diver-first. Learn the standard dive master tip, full-service gas station etiquette, and how Dutch norms shape everything.</div>
-          <div class="blog-card-footer">
-            <span>Updated November 2026</span>
-            <span class="blog-card-read">Read guide →</span>
-          </div>
+      <a href="/blog-bonaire-tipping-guide" class="bl-card">
+        <div class="bl-thumb"><img src="/images/bonaire-aerial-800.webp" srcset="/images/bonaire-aerial-600.webp 600w, /images/bonaire-aerial-800.webp 800w" sizes="(max-width: 900px) 92vw, 360px" width="800" height="533" alt="The coast of Bonaire from above" loading="eager" decoding="async"><span class="bl-tag tag-bonaire">🤿 Bonaire</span></div>
+        <div class="bl-body">
+          <h3 class="bl-title">Do You Tip in Bonaire?</h3>
+          <p class="bl-ex">The diver’s guide: dive masters, shore diving, boat crews and the full-service gas station.</p>
+          <ul class="bl-chips"><li>Restaurants 10–15%</li><li>Dive master $5–10</li><li>USD only</li></ul>
+          <div class="bl-foot"><span>Updated Nov 2026 &middot; 8 min read</span><span class="bl-read">Read guide &rarr;</span></div>
         </div>
       </a>
-
-      <a href="/blog-curacao-tipping-guide" class="blog-card">
-        <div class="blog-card-thumb blog-card-thumb-curacao">
-          <img class="abc-thumb" src="/images/curacao-willemstad-aerial-600.webp" width="600" height="315" alt="The Handelskade in Willemstad, Curaçao" loading="lazy" decoding="async">
-        </div>
-        <div class="blog-card-body">
-          <div class="blog-card-tags">
-            <span class="blog-card-tag tag-curacao">🏛️ Curaçao</span>
-            <span class="blog-card-tag tag-guide">Island Guide</span>
-          </div>
-          <div class="blog-card-title">Do You Tip in Curaçao? Service Charge Explained</div>
-          <div class="blog-card-excerpt">The most confusing tipping rules in the ABC Islands. Learn what servicio means, when you have already tipped, and when you still need to.</div>
-          <div class="blog-card-footer">
-            <span>Updated November 2026</span>
-            <span class="blog-card-read">Read guide →</span>
-          </div>
+      <a href="/blog-curacao-tipping-guide" class="bl-card">
+        <div class="bl-thumb"><img src="/images/curacao-willemstad-aerial-800.webp" srcset="/images/curacao-willemstad-aerial-600.webp 600w, /images/curacao-willemstad-aerial-800.webp 800w" sizes="(max-width: 900px) 92vw, 360px" width="800" height="533" alt="The Handelskade in Willemstad, Curaçao" loading="eager" decoding="async"><span class="bl-tag tag-curacao">🏛️ Curaçao</span></div>
+        <div class="bl-body">
+          <h3 class="bl-title">Do You Tip in Curaçao?</h3>
+          <p class="bl-ex">What “servicio” on your bill means, when you have already tipped, and taxis without meters.</p>
+          <ul class="bl-chips"><li>Check for servicio</li><li>No charge: 10–15%</li><li>Taxi ~10%</li></ul>
+          <div class="bl-foot"><span>Updated Nov 2026 &middot; 9 min read</span><span class="bl-read">Read guide &rarr;</span></div>
         </div>
       </a>
-
     </div>
-  </div>
+  </section>
+
+  <section class="bl-section">
+    <div class="bl-head">
+      <h2>Tipping at a glance</h2>
+      <p>The quick version for all three islands. The guides explain the details and exceptions.</p>
+    </div>
+    <div class="bl-table-wrap">
+      <table class="bl-table">
+        <thead><tr><th scope="col"><span class="sr">Situation</span></th><th scope="col"><a href="/blog-aruba-tipping-guide">🌴 Aruba</a></th><th scope="col"><a href="/blog-bonaire-tipping-guide">🤿 Bonaire</a></th><th scope="col"><a href="/blog-curacao-tipping-guide">🏛️ Curaçao</a></th></tr></thead>
+        <tbody><tr><th scope="row">Restaurant, no service charge</th><td>15–20%</td><td>10–15%</td><td>10–15%</td></tr><tr><th scope="row">Service charge on the bill</th><td>Sometimes (~15%)</td><td>Sometimes</td><td>Often (servicio)</td></tr><tr><th scope="row">Bar drinks</th><td>$1–2 per drink</td><td>$1–2 per drink</td><td>$1–2 per drink</td></tr><tr><th scope="row">Housekeeping</th><td>$2–5 per day</td><td>$2–3 per day</td><td>$2–5 per day</td></tr><tr><th scope="row">Taxi</th><td>10–15%, fixed fares</td><td>Round up or ~10%</td><td>~10%, fixed rates</td></tr><tr><th scope="row">Dive master</th><td>$5–10 per dive</td><td>$5–10 per dive</td><td>$5–10 per dive</td></tr><tr><th scope="row">Currency for tips</th><td>USD or florin</td><td>USD (official)</td><td>USD or guilder</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="bl-section">
+    <div class="bl-head">
+      <h2>Popular questions</h2>
+      <p>Jump straight to the answer in the right guide.</p>
+    </div>
+    <ul class="bl-qs"><li><a href="/blog-aruba-tipping-guide#allinclusive">Do you tip at all-inclusive resorts in Aruba?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-aruba-tipping-guide#rule">Is a service charge included in Aruba restaurants?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-aruba-tipping-guide#cruise">How do you tip on a cruise stop in Aruba?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-tipping-guide#divemasters">How much do you tip a dive master in Bonaire?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-tipping-guide#shorediving">Do you tip for shore diving in Bonaire?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-tipping-guide#gasstation">Why tip at the gas station in Bonaire?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-tipping-guide#servicio">What does servicio mean on a Curaçao bill?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-tipping-guide#taxis">How much do you tip a taxi driver in Curaçao?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-tipping-guide#currency">Can I tip in US dollars in Curaçao?<span aria-hidden="true">&rarr;</span></a></li></ul>
+  </section>
 
   <!-- BOTTOM CTA -->
   <div class="cta-band">
@@ -397,21 +420,6 @@
 
 <script>
 // ── CATEGORY FILTER ────────────────────────────────────────────────────────────
-function filterCat(cat) {
-  // Update buttons
-  document.querySelectorAll('.cat-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.getAttribute('onclick').includes(`'${cat}'`));
-  });
-
-  // Show/hide sections
-  document.querySelectorAll('.blog-section-group').forEach(section => {
-    if (cat === 'all') {
-      section.classList.add('show');
-    } else {
-      section.classList.toggle('show', section.dataset.cat === cat);
-    }
-  });
-}
 
 // ── MOBILE MENU ────────────────────────────────────────────────────────────────
 function toggleMobileMenu() {

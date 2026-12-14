@@ -279,6 +279,22 @@ html body .bl-table a{display:inline-block;padding:8px 0}
   html body .faq-body,html body .faq-body p{font-size:15.5px}
   html body .tip-table{font-size:14.5px}
 }
+/* Accessible contrast (WCAG AA) */
+html body .site-nav-cta,html body .calc-cta-btn,html body .cta-band-btn{background:#007585}
+html body .site-nav-cta:hover,html body .calc-cta-btn:hover,html body .cta-band-btn:hover{background:#005f6b}
+html body .author-box-label,html body .author-box a{color:#007585}
+html body .tag-aruba{color:#a3431a}
+html body .tag-curacao{color:#7a5500}
+html body .amount-none{color:#4b5563 !important}
+html body .sidebar-cta p{color:#4b5563}
+body:has(a[href="/?island=aruba"]) .tip-box-label{color:#a3431a}
+body:has(a[href="/?island=aruba"]) .sidebar-cta-btn{background:#b4441a}
+body:has(a[href="/?island=curacao"]) .tip-box-label{color:#7a5500}
+body:has(a[href="/?island=curacao"]) .sidebar-cta-btn{background:#8a5f00}
+body:has(a[href="/?island=bonaire"]) .tip-box-label{color:#006a80}
+body:has(a[href="/?island=bonaire"]) .sidebar-cta-btn{background:#006a80}
+html body .calc-cta .calc-cta-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin-bottom:8px;color:#fff;line-height:1.3}
+@media (max-width:600px){html body .calc-cta .calc-cta-title{font-size:18px}}
 /* Mobile layout fixes */
 html body .article-layout{grid-template-columns:minmax(0,1fr)}
 html body .article-body{min-width:0}

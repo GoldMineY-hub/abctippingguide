@@ -338,6 +338,22 @@ html body .bl-table a{display:inline-block;padding:8px 0}
   html body .faq-body,html body .faq-body p{font-size:15.5px}
   html body .tip-table{font-size:14.5px}
 }
+/* Accessible contrast (WCAG AA) */
+html body .site-nav-cta,html body .calc-cta-btn,html body .cta-band-btn{background:#007585}
+html body .site-nav-cta:hover,html body .calc-cta-btn:hover,html body .cta-band-btn:hover{background:#005f6b}
+html body .author-box-label,html body .author-box a{color:#007585}
+html body .tag-aruba{color:#a3431a}
+html body .tag-curacao{color:#7a5500}
+html body .amount-none{color:#4b5563 !important}
+html body .sidebar-cta p{color:#4b5563}
+body:has(a[href="/?island=aruba"]) .tip-box-label{color:#a3431a}
+body:has(a[href="/?island=aruba"]) .sidebar-cta-btn{background:#b4441a}
+body:has(a[href="/?island=curacao"]) .tip-box-label{color:#7a5500}
+body:has(a[href="/?island=curacao"]) .sidebar-cta-btn{background:#8a5f00}
+body:has(a[href="/?island=bonaire"]) .tip-box-label{color:#006a80}
+body:has(a[href="/?island=bonaire"]) .sidebar-cta-btn{background:#006a80}
+html body .calc-cta .calc-cta-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin-bottom:8px;color:#fff;line-height:1.3}
+@media (max-width:600px){html body .calc-cta .calc-cta-title{font-size:18px}}
 /* Mobile layout fixes */
 html body .article-layout{grid-template-columns:minmax(0,1fr)}
 html body .article-body{min-width:0}
@@ -411,7 +427,7 @@ html body .article-body{min-width:0}
 </header>
 
 <!-- ARTICLE LAYOUT -->
-<div class="article-layout">
+<main class="article-layout">
 
   <article class="article-body">
 
@@ -429,7 +445,7 @@ html body .article-body{min-width:0}
     <p>This guide explains exactly what <em>servicio</em> means, when you have already paid it, when you have not, and how much to tip in every situation you will encounter on the island.</p>
 
     <div class="calc-cta">
-      <h3>Calculate your Curaçao tip instantly</h3>
+      <p class="calc-cta-title">Calculate your Curaçao tip instantly</p>
       <p>Enter your bill amount, check the service charge toggle, and get the correct tip in seconds.</p>
       <a href="/?island=curacao" class="calc-cta-btn">🧮 Open Curaçao Tip Calculator</a>
     </div>
@@ -548,7 +564,7 @@ html body .article-body{min-width:0}
     <p>Tip tour guides $5&#8211;10 per person for a half&#8211;day excursion and boat crews $5&#8211;10 per person. Check restaurant bills for a service charge before tipping.</p>
 
     <div class="calc-cta">
-      <h3>Calculate your exact Curaçao tip</h3>
+      <p class="calc-cta-title">Calculate your exact Curaçao tip</p>
       <p>Toggle the service charge switch if servicio is on your bill. Get the right amount instantly.</p>
       <a href="/?island=curacao" class="calc-cta-btn">🧮 Calculate My Curaçao Tip</a>
     </div>
@@ -599,7 +615,7 @@ html body .article-body{min-width:0}
     </div>
     </aside>
 
-</div>
+</main>
 
 <!-- RELATED POSTS -->
 <section class="related-section">

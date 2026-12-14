@@ -1,7 +1,7 @@
 // ABC Tipping Guide — Service Worker
 // Caches all pages and assets for full offline support
 
-const CACHE_NAME = 'abc-tipping-v14';
+const CACHE_NAME = 'abc-tipping-v15';
 
 const PAGES_TO_CACHE = [
   '/',
@@ -9,6 +9,8 @@ const PAGES_TO_CACHE = [
   '/blog-aruba-tipping-guide',
   '/blog-bonaire-tipping-guide',
   '/blog-curacao-tipping-guide',
+  '/blog-aruba-cash-to-bring',
+  '/blog-aruba-cruise-tipping',
   '/privacy',
   '/install.js',
   '/favicon.svg',

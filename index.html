@@ -695,7 +695,7 @@
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-body">
-        <p>Tipping individual staff at all-inclusive resorts is standard practice and expected in the ABC Islands, particularly in Aruba where most of the large all-inclusive properties are located. The all-inclusive price covers your accommodation, food, and drinks, but it does not include gratuities for the people who personally serve you each day. Many resort workers rely on these individual tips as a significant part of their income.</p>
+        <p>You don&#8217;t have to. Gratuities are generally included in all-inclusive rates in the ABC Islands. For Aruba, where most of the large all-inclusive resorts are, <a href="https://www.aruba.com/uk/plan-your-visit-today/tips-for-visitors/tipping-in-aruba" rel="noopener" target="_blank">Aruba&#8217;s official tourism site</a> confirms that tipping is included. Many guests still leave a little extra for staff who go the extra mile, such as $1&#8211;2 per drink at the bar or $2&#8211;5 per day for housekeeping. Check your resort&#8217;s own policy too. <a href="/blog-aruba-tipping-guide#allinclusive">How much to tip at an all-inclusive in Aruba &rarr;</a></p>
         <p>The recommended amounts are: <strong>$2–5 per day</strong> for housekeeping (leave the tip daily on your pillow or beside the bed, not as a lump sum at checkout, which ensures the right person receives it each day), <strong>$1–2 per drink</strong> for pool bar or beach bar staff, <strong>$2–3 per meal</strong> for restaurant servers within the resort, and <strong>$5–10</strong> for a concierge or activities coordinator who arranges something special for you. If you use a spa service, check whether gratuity is already added. If not, tip 15–20%.</p>
       </div>
     </div>
@@ -767,21 +767,21 @@ const ISLANDS = {
     quick: [
       { key: 'Local currency', val: 'Aruban Florin (AWG)', tag: null },
       { key: 'USD accepted', val: 'Yes, accepted everywhere', tag: 'green' },
-      { key: 'Service charge', val: 'Usually NOT included', tag: 'yellow' },
+      { key: 'Service charge', val: 'Sometimes (~15%)', tag: 'yellow' },
       { key: 'Standard tip', val: '15–20%', tag: null },
       { key: 'Cash tip?', val: 'Preferred', tag: null },
       { key: 'Pro tip', val: 'Carry $1 & $5 bills', tag: null },
     ],
     insights: [
-      { icon: '🏨', text: 'All-inclusive resorts: tip $2–5/day housekeeping, $1–2 per drink at pool bar.' },
+      { icon: '🏨', text: 'All-inclusive resorts: tips are included. Extra is optional: $1–2 per drink, $2–5/day housekeeping.' },
       { icon: '🍽️', text: 'High-end restaurants expect 18–20%. Some add a ~15% service charge, shared among all staff; check the bill.' },
       { icon: '🚕', text: 'Taxis: no meters, fixed fares by destination. Tip 10–15% or round up.' },
       { icon: '💳', text: 'Card tip lines are common. Leave cash if you want staff to actually receive it.' },
     ],
     categories: ['All', 'Dining', 'Transport', 'Hotel', 'Activities'],
     tips: [
-      { cat: 'Dining', scenario: 'Restaurant (no service charge)', sub: 'Sit-down meals', amount: '15–20%', when: 'After meal', notes: 'Check bill first. Service charge is rare in Aruba' },
-      { cat: 'Dining', scenario: 'Restaurant (service charge included)', sub: 'Check bill for "service"', amount: '5–10% extra', when: 'Exceptional service only', notes: 'Service charge is usually 10–15%' },
+      { cat: 'Dining', scenario: 'Restaurant (no service charge)', sub: 'Sit-down meals', amount: '15–20%', when: 'After meal', notes: 'Check the bill first for a service charge' },
+      { cat: 'Dining', scenario: 'Restaurant (service charge included)', sub: 'Check bill for "service"', amount: '0–5% extra', when: 'Exceptional service only', notes: 'Usually ~15%, shared among all staff' },
       { cat: 'Dining', scenario: 'Bars & Cafés', sub: 'Per drink or tab total', amount: '$1–2/drink or 10–15%', when: 'End of drink/tab', notes: '' },
       { cat: 'Dining', scenario: 'Food Delivery', sub: '', amount: '10–15% or $3–5', when: 'On delivery', notes: '' },
       { cat: 'Transport', scenario: 'Taxi', sub: 'Fixed fares, no meter', amount: '10–15% or round up', when: 'End of ride', notes: 'Ask the fare before you get in' },
@@ -791,8 +791,8 @@ const ISLANDS = {
       { cat: 'Hotel', scenario: 'Spa Services', sub: '', amount: '15–20%', when: 'After service', notes: 'Often added automatically. Check your receipt' },
       { cat: 'Activities', scenario: 'Tour Guide (group)', sub: 'Per person', amount: '$5–10/person', when: 'End of tour', notes: 'More for full-day tours' },
       { cat: 'Activities', scenario: 'Tour Guide (private)', sub: 'Per booking', amount: '$20–50 total', when: 'End of tour', notes: 'Depends on length and quality' },
-      { cat: 'Hotel', scenario: 'All-inclusive Restaurant', sub: 'Resort dining', amount: '$2–5/meal', when: 'After each meal', notes: 'Not included in all-inclusive price' },
-      { cat: 'Hotel', scenario: 'Pool or Beach Bar', sub: 'Per drink', amount: '$1–2/drink', when: 'Per drink', notes: 'Even at all-inclusive resorts' },
+      { cat: 'Hotel', scenario: 'All-inclusive Restaurant', sub: 'Resort dining', amount: '$2–5/meal', when: 'After each meal', notes: 'Optional: tips are included in the rate' },
+      { cat: 'Hotel', scenario: 'Pool or Beach Bar', sub: 'Per drink', amount: '$1–2/drink', when: 'Per drink', notes: 'Optional at all-inclusive resorts' },
       { cat: 'Hotel', scenario: 'Room Service', sub: '', amount: '$2–5', when: 'Per delivery', notes: 'Check if gratuity already added to bill' },
       { cat: 'Transport', scenario: 'Car Rental Shuttle', sub: '', amount: '$2–3', when: 'End of ride', notes: '' },
     ],

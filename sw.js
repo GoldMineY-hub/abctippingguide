@@ -1,16 +1,15 @@
 // ABC Tipping Guide — Service Worker
 // Caches all pages and assets for full offline support
 
-const CACHE_NAME = 'abc-tipping-v12';
+const CACHE_NAME = 'abc-tipping-v13';
 
 const PAGES_TO_CACHE = [
   '/',
-  '/index.html',
-  '/blog.html',
-  '/blog-aruba-tipping-guide.html',
-  '/blog-bonaire-tipping-guide.html',
-  '/blog-curacao-tipping-guide.html',
-  '/privacy.html',
+  '/blog',
+  '/blog-aruba-tipping-guide',
+  '/blog-bonaire-tipping-guide',
+  '/blog-curacao-tipping-guide',
+  '/privacy',
   '/favicon.svg',
   '/manifest.json',
 ];
@@ -37,7 +36,7 @@ self.addEventListener('activate', e => {
   );
 });
 
-// Fetch — cache first, fall back to network
+// Fetch — pages network-first, other files cache-first
 self.addEventListener('fetch', e => {
   // Skip non-GET requests and external APIs
   if (e.request.method !== 'GET') return;
@@ -48,20 +47,27 @@ self.addEventListener('fetch', e => {
   if (url.hostname.includes('googleapis.com')) return;
   if (url.hostname.includes('gstatic.com')) return;
 
-  e.respondWith(
-    caches.match(e.request).then(cached => {
-      if (cached) return cached;
-      return fetch(e.request).then(response => {
-        // Cache successful HTML responses
-        if (response.ok && e.request.destination === 'document') {
+  if (url.origin !== self.location.origin) return;
+
+  // Pages: network first, so visitors always get the latest version.
+  // Cache is only used when offline.
+  if (e.request.mode === 'navigate' || e.request.destination === 'document') {
+    e.respondWith(
+      fetch(e.request).then(response => {
+        if (response.ok && !response.redirected) {
           const clone = response.clone();
           caches.open(CACHE_NAME).then(cache => cache.put(e.request, clone));
         }
         return response;
-      }).catch(() => {
-        // Offline fallback — return cached index
-        return caches.match('/');
-      });
-    })
+      }).catch(() =>
+        caches.match(e.request, { ignoreSearch: true }).then(cached => cached || caches.match('/'))
+      )
+    );
+    return;
+  }
+
+  // Images, icons etc.: cache first, fall back to network.
+  e.respondWith(
+    caches.match(e.request).then(cached => cached || fetch(e.request))
   );
 });

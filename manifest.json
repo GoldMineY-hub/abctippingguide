@@ -1,7 +1,7 @@
 {
   "name": "ABC Islands Tipping Guide",
   "short_name": "ABC Tipping",
-  "description": "Tipping guide and calculator for Aruba, Bonaire and Curaçao",
+  "description": "Free tip calculator and tipping guide for Aruba, Bonaire and Curaçao. Works offline on the island.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#003d4f",
@@ -26,5 +26,67 @@
     "utilities"
   ],
   "lang": "en",
-  "scope": "/"
+  "scope": "/",
+  "id": "/",
+  "shortcuts": [
+    {
+      "name": "Aruba tip calculator",
+      "short_name": "Aruba",
+      "url": "/?island=aruba",
+      "icons": [
+        {
+          "src": "/favicon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Bonaire tip calculator",
+      "short_name": "Bonaire",
+      "url": "/?island=bonaire",
+      "icons": [
+        {
+          "src": "/favicon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Curaçao tip calculator",
+      "short_name": "Curaçao",
+      "url": "/?island=curacao",
+      "icons": [
+        {
+          "src": "/favicon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/screenshot-calculator-mobile.webp",
+      "sizes": "1080x2337",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Tip calculator for Aruba, Bonaire and Curaçao"
+    },
+    {
+      "src": "/images/screenshot-aruba-guide-mobile.webp",
+      "sizes": "1080x2337",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "How much to tip in Aruba, at a glance"
+    },
+    {
+      "src": "/images/screenshot-calculator-desktop.webp",
+      "sizes": "1920x1200",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Tip calculator on desktop"
+    }
+  ]
 }

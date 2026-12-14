@@ -331,6 +331,34 @@ html body .article-body{min-width:0}
 }
 @media screen and (min-width:1400px){html{zoom:1.2}}
 </style>
+<style id="cs-style">
+.cs-box{display:flex;gap:20px;align-items:center;background:#fffaf0;border:1.5px solid #f0dcb4;border-radius:18px;padding:22px 24px;margin:28px 0}
+.cs-box img{width:96px;height:124px;flex-shrink:0;border-radius:8px;box-shadow:0 4px 14px rgba(0,40,60,.14);background:#fff}
+.cs-body{flex:1;min-width:0}
+.cs-title{font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:700;color:#003d4f;margin:0 0 6px;line-height:1.25}
+.cs-text{font-size:15px;color:#334155;margin:0 0 14px;line-height:1.55}
+.cs-row{display:flex;gap:8px;flex-wrap:wrap}
+.cs-form input[type=email],.cs-form select{font:inherit;font-size:16px;padding:11px 14px;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;color:#1e293b;min-height:46px}
+.cs-form input[type=email]{flex:1 1 220px;min-width:0}
+.cs-form select{flex:0 1 190px}
+.cs-form button{font:inherit;font-size:15px;font-weight:700;background:#a3431a;color:#fff;border:0;border-radius:10px;padding:0 20px;min-height:46px;cursor:pointer}
+.cs-form button:hover{background:#8a3814}
+.cs-form button:disabled{opacity:.7;cursor:wait}
+.cs-form input:focus-visible,.cs-form select:focus-visible,.cs-form button:focus-visible{outline:3px solid #007585;outline-offset:2px}
+.cs-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.cs-small{font-size:13px;color:#5b6573;margin:10px 0 0;line-height:1.5}
+.cs-small a{color:#5b6573}
+.cs-msg{font-size:14px;margin:8px 0 0;min-height:0}
+.cs-err{color:#b42318}
+.cs-done{font-size:15px;color:#14532d;background:#ecfdf3;border-radius:10px;padding:12px 14px;margin:0;line-height:1.55}
+.cs-side{background:#fffaf0;border:1.5px solid #f0dcb4;border-radius:16px;padding:18px;text-align:center}
+.cs-side img{width:84px;height:108px;border-radius:6px;box-shadow:0 3px 10px rgba(0,40,60,.14);margin:0 auto 10px;display:block}
+.cs-side .cs-title{font-size:17px}
+.cs-side .cs-text{font-size:14px;margin-bottom:12px}
+.cs-side a.cs-side-btn{display:inline-block;background:#a3431a;color:#fff;font-weight:700;font-size:14px;padding:10px 18px;border-radius:100px;text-decoration:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+@media(max-width:600px){.cs-box{flex-direction:column;align-items:flex-start;padding:20px 18px}.cs-box img{width:80px;height:103px}.cs-form select,.cs-form button{flex:1 1 100%}}
+</style>
 </head>
 <body>
 
@@ -425,6 +453,37 @@ html body .article-body{min-width:0}
     </div>
     <ul class="bl-qs"><li><a href="/blog-aruba-cash-to-bring">How much cash should I bring to Aruba? Free cash planner<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-aruba-cruise-tipping">How much do I tip on an Aruba cruise stop?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-cash-and-currency">What currency does Cura&#231;ao use in 2026? Cash planner<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-cruise-tipping">How much do I tip on a Cura&#231;ao cruise stop?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-cash-to-bring">How much cash do I need on Bonaire? Planner for divers<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-cruise-tipping">Bonaire cruise stop: tips and the nature fee<span aria-hidden="true">&rarr;</span></a></li></ul>
   </section>
+
+  <section class="cs-box" id="cheat-sheet" aria-labelledby="cs-t-b">
+      <img src="/images/cheat-sheet-thumb.webp" width="96" height="124" alt="" loading="lazy">
+      <div class="cs-body">
+        <h2 class="cs-title" id="cs-t-b">Free tipping cheat sheet for all 3 islands</h2>
+        <p class="cs-text">How much to tip in Aruba, Bonaire and Cura&#231;ao on one page, plus a checklist for before you fly. Print it or keep it on your phone.</p>
+        <form class="cs-form" action="/api/cheatsheet" method="post" novalidate>
+          <div class="cs-row">
+            <label class="sr-only" for="cs-e-b">Your email address</label>
+            <input type="email" id="cs-e-b" name="EMAIL" placeholder="Your email address" autocomplete="email" required maxlength="254">
+            <label class="sr-only" for="cs-v-b">When do you travel?</label>
+            <select id="cs-v-b" name="VERTREK">
+              <option value="">When do you travel?</option>
+              <option value="within-2-weeks">Within 2 weeks</option>
+              <option value="within-2-months">Within 2 months</option>
+              <option value="later">Later this year or next</option>
+              <option value="not-booked">Not booked yet</option>
+            </select>
+            <button type="submit">Send me the cheat sheet</button>
+          </div>
+          <div class="cs-hp" aria-hidden="true">
+            <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+            <label>Leave empty <input type="text" name="email_address_check" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <input type="hidden" name="ts" value=""><input type="hidden" name="js" value=""><input type="hidden" name="page" value="">
+          <p class="cs-msg" aria-live="polite"></p>
+          <p class="cs-small">Free. One email with the PDF, then the odd travel tip. Unsubscribe anytime. <a href="/privacy">Privacy</a></p>
+        </form>
+      </div>
+    </section>
+
 
   <section class="bl-section">
     <div class="bl-head">
@@ -530,5 +589,6 @@ document.addEventListener('click', e => {
 });
 </script>
 
+<script src="/signup.js" defer></script>
 </body>
 </html>

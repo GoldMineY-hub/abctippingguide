@@ -83,7 +83,52 @@
 .scroll-top-btn{position:fixed;bottom:24px;right:20px;z-index:200;width:40px;height:40px;border-radius:50%;background:var(--sea);color:white;border:none;cursor:pointer;display:none;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 16px rgba(0,153,170,.35);transition:all .2s;font-family:inherit}.scroll-top-btn.show{display:flex}.scroll-top-btn:hover{background:var(--sea-dark);transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,153,170,.4)}
 </style>
 <style id="desktop-size">
-/* Desktop: everything a bit larger for easier reading. Phones/tablets unchanged. */
+/* ===== Readability for all visitors (desktop + mobile) ===== */
+/* Labels, tags and table headers: never smaller than 12px */
+html body .tip-box-label,html body .author-box-label,html body .sidebar-card-label,html body .related-tag,
+html body .blog-card-island,html body .servicio-scenario-label,html body .page-hero-eyebrow,html body .section-eyebrow,
+html body .guide-header-eyebrow,html body .quick-header-label,html body .insight-header-label,html body .calc-field-label,
+html body .cmr-label,html body .cmr-item-label,html body .panel-label,html body .island-context-card-subtitle,
+html body .hero-badge,html body .article-tag,html body .sidebar-tag,html body .blog-card-read,html body .quick-footer-updated{font-size:12px}
+html body .tip-table th,html body .guide-table th{font-size:11.5px !important}
+/* Amounts and small table text */
+html body .tip-table .amount,html body .amount-none,html body .amount-pill{font-size:13px !important}
+html body .scenario-sub,html body .service-sub,html body .island-context-stat-key,html body .island-context-stat-val,
+html body .servicio-scenario-note,html body .how-to-text,html body .curr-opt,html body .suggest-btn,
+html body .feedback-yes-btn,html body .feedback-suggest-btn,html body .reset-btn{font-size:13px}
+/* Comfortable tap targets */
+html body .curr-opt{min-height:34px;padding:6px 14px}
+html body .suggest-btn,html body .feedback-yes-btn,html body .feedback-suggest-btn{min-height:40px}
+html body .article-breadcrumb a{padding:8px 4px;display:inline-block}
+html body .site-footer .sf-links a{padding:8px 0;display:inline-block}
+html body .m-toc li{margin:0}
+html body .m-toc a{display:block;padding:9px 0}
+html body .toc-item{padding-top:10px;padding-bottom:10px}
+html body .bl-table a{display:inline-block;padding:8px 0}
+/* Mobile: body text 16px, the size phones are designed for */
+@media screen and (max-width:1023px){
+  html body .article-body p,html body .article-body li{font-size:16px}
+  html body .tip-box p,html body .info-box p,html body .author-box p{font-size:15px}
+  html body .intro-text p,html body .insight-text,html body .island-context-card-body p,html body .blog-card-excerpt{font-size:15px}
+  html body .faq-body,html body .faq-body p{font-size:15.5px}
+  html body .tip-table{font-size:14.5px}
+}
+/* Mobile layout fixes */
+html body .article-layout{grid-template-columns:minmax(0,1fr)}
+html body .article-body{min-width:0}
+@media screen and (max-width:600px){
+  html body .tip-table{min-width:0}
+  html body .tip-table th,html body .tip-table td{padding:10px 8px}
+  html body .tip-table .amount{white-space:normal}
+  /* Pages without a hamburger menu: keep Guides + Calculate tip visible */
+  body:not(:has(.mobile-menu-btn)) .site-nav-links{display:flex;gap:2px}
+  body:not(:has(.mobile-menu-btn)) .site-nav-link{display:none}
+  body:not(:has(.mobile-menu-btn)) .site-nav-link[href="/blog"]{display:inline-block;padding:9px 10px}
+  body:not(:has(.mobile-menu-btn)) .site-nav-cta{padding:9px 14px;white-space:nowrap}
+}
+@media screen and (max-width:430px){body:not(:has(.mobile-menu-btn)) .site-nav-link[href="/blog"]{display:none}}
+@media screen and (min-width:761px){html body .article-layout{grid-template-columns:minmax(0,1fr) 280px}}
+/* Desktop: everything a bit larger for easier reading */
 @media screen and (min-width:1024px){
   html{zoom:1.1}
   .site-nav-link,.site-nav-cta{font-size:15px}
@@ -611,9 +656,9 @@
       <div class="blog-card-body">
         <div class="blog-card-meta">
           <span class="blog-card-island" style="background:#fff3ee;color:#a03d10">Aruba</span>
-          <span class="blog-card-read">7 min read</span>
+          <span class="blog-card-read">10 min read</span>
         </div>
-        <div class="blog-card-title">Do You Tip in Aruba? 2026 Tipping Guide</div>
+        <div class="blog-card-title">Tipping in Aruba (2026): How Much to Tip</div>
         <div class="blog-card-excerpt">Restaurants, all-inclusive resorts, taxis and hotels. Everything you need before your Aruba trip.</div>
       </div>
     </a>
@@ -756,7 +801,7 @@
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="sf-meta">
-        <span>Last updated November 2026</span><span class="sf-dot"></span><span>abctippingguide.com</span>
+        <span>Last updated December 2026</span><span class="sf-dot"></span><span>abctippingguide.com</span>
       </div>
       <p class="sf-note">Amounts in USD unless converted. Exchange rates: 1 AWG = $0.56 &middot; 1 XCG = $0.56 (both pegged to the US dollar). Information is for guidance only and may vary.</p>
     </div>
@@ -772,7 +817,7 @@ const ISLANDS = {
   aruba: {
     name: 'Aruba',
     flag: '🇦🇼',
-    lastUpdated: 'November 2026',
+    lastUpdated: 'December 2026',
     currency: { name: 'Aruban Florin', code: 'AWG', symbol: 'Afl', rate: 1 / 0.56 },
     quick: [
       { key: 'Local currency', val: 'Aruban Florin (AWG)', tag: null },

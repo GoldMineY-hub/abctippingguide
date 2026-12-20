@@ -425,7 +425,7 @@ html body .dp p.dp-sub{font-size:15px!important;color:#3d5560;margin:0 0 16px}
 .dp-lines{list-style:none;padding:0;margin:0 0 8px}
 html body .dp .dp-lines li{font-size:15px!important;color:#fff!important;padding:3px 0;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(255,255,255,.14);line-height:1.5}
 html body .dp p.dp-note{font-size:14px!important;color:rgba(255,255,255,.9)!important;margin:6px 0 0}
-@media(max-width:640px){.dp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dp{padding:16px}.dp-total{font-size:36px}}
+@media(max-width:640px){.dp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dp-full{grid-column:1/-1}.dp{padding:16px}.dp-total{font-size:36px}}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
@@ -518,7 +518,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <label class="dp-f"><span>Guided shore dives (per diver)</span><input type="number" id="dpGuided" min="0" max="60" value="0" inputmode="numeric"></label>
         <label class="dp-f"><span>Weeks of solo shore diving</span><input type="number" id="dpWeeks" min="0" max="8" value="1" inputmode="numeric"></label>
         <label class="dp-f"><span>Private lessons (total)</span><input type="number" id="dpLessons" min="0" max="20" value="0" inputmode="numeric"></label>
-        <div class="dp-f"><span>Tip level</span>
+        <div class="dp-f dp-full"><span>Tip level</span>
           <div class="dp-lv" role="group" aria-label="Tip level">
             <button type="button" data-lv="0" aria-pressed="false">Modest</button>
             <button type="button" data-lv="1" aria-pressed="true">Standard</button>

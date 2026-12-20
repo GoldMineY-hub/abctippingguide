@@ -327,6 +327,23 @@ body.home-v2 .offline-pwa-btn{font-size:14px;padding:8px 16px;margin:0;backgroun
   body.home-v2 .hero-v2{padding-top:clamp(24px,3.5vw,40px);padding-bottom:20px}
   body.home-v2 .hero-v2 .hero-inner{gap:12px}
 }
+/* Three-island comparison */
+body.home-v2 .compare-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);box-shadow:0 2px 10px rgba(18,48,58,.05)}
+body.home-v2 .compare-card h2{font-size:clamp(22px,2.6vw,28px);font-weight:800;margin:0 0 14px;color:var(--ink)}
+body.home-v2 .compare-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+body.home-v2 .compare-table{width:100%;border-collapse:collapse;font-size:16px;min-width:520px}
+body.home-v2 .compare-table th,body.home-v2 .compare-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+body.home-v2 .compare-table thead th{font-size:14px;font-weight:800;color:var(--ink);background:var(--sand)}
+body.home-v2 .compare-table thead th:nth-child(2){color:#b14e1f}
+body.home-v2 .compare-table thead th:nth-child(3){color:#0b6f7c}
+body.home-v2 .compare-table thead th:nth-child(4){color:#1d5fa6}
+body.home-v2 .compare-table tbody th{font-weight:700;color:var(--ink-2);width:34%}
+body.home-v2 .compare-table td{font-weight:700;color:var(--ink)}
+body.home-v2 .compare-table tbody tr:last-child th,body.home-v2 .compare-table tbody tr:last-child td{border-bottom:none}
+body.home-v2 .compare-note{margin-top:12px;font-size:15px;color:var(--ink-2)}
+body.home-v2 .compare-note a{color:var(--teal);font-weight:700}
+body.home-v2 .hero-v2 .hero-subtitle strong{color:var(--ink)}
+@media (max-width:740px){body.home-v2 .compare-card{padding:16px 12px}body.home-v2 .compare-table{font-size:14px;min-width:0;table-layout:fixed}body.home-v2 .compare-table th,body.home-v2 .compare-table td{padding:9px 4px;word-break:normal;overflow-wrap:normal;hyphens:auto;-webkit-hyphens:auto}body.home-v2 .compare-table td{font-size:13.5px}body.home-v2 .compare-table tbody th{width:28%;font-size:13.5px}body.home-v2 .compare-table thead th{font-size:13px}}
 /* Mobile */
 @media (max-width:740px){
   body.home-v2 .calc-card{grid-template-columns:1fr!important}
@@ -405,7 +422,7 @@ body.home-v2 .scroll-top-btn{background:var(--teal);box-shadow:0 4px 16px rgba(1
   <div class="hero-inner">
     <div class="hero-badge"><span class="hero-badge-dot"></span> Updated December 2026</div>
     <h1>Do you tip in Aruba, Bonaire &amp; Cura&ccedil;ao?</h1>
-    <p class="hero-subtitle">Yes, but the right amount depends on the island. Pick yours, type in the bill and get the exact tip in seconds.</p>
+    <p class="hero-subtitle"><strong>Yes.</strong> Tip <strong>15&ndash;20% in Aruba</strong> and <strong>10&ndash;15% in Bonaire and Cura&ccedil;ao</strong>. But check your bill first: if it already shows a service charge (in Cura&ccedil;ao often called <em>servicio</em>), you have already tipped.</p>
     <ul class="hero-trust" aria-label="Why use this calculator">
       <li><span class="ht-check" aria-hidden="true">&#10003;</span> Free, no ads</li>
       <li><span class="ht-check" aria-hidden="true">&#10003;</span> Works offline</li>
@@ -593,6 +610,23 @@ body.home-v2 .scroll-top-btn{background:var(--teal);box-shadow:0 4px 16px rgba(1
         </div>
 
       </div>
+
+      <section class="compare-card" aria-labelledby="compareTitle">
+        <h2 id="compareTitle">How much to tip on each island</h2>
+        <div class="compare-wrap">
+        <table class="compare-table">
+          <thead><tr><th scope="col">Situation</th><th scope="col">Aruba</th><th scope="col">Bonaire</th><th scope="col">Cura&ccedil;ao</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Restaurant (no service charge)</th><td>15&ndash;20%</td><td>10&ndash;15%</td><td>10&ndash;15%</td></tr>
+            <tr><th scope="row">Service charge on bill?</th><td>Sometimes (~15%)</td><td>Sometimes</td><td>Often, as &ldquo;servicio&rdquo;</td></tr>
+            <tr><th scope="row">Taxi</th><td>10&ndash;15% or round up</td><td>10&ndash;15% or round up</td><td>~10% or round up</td></tr>
+            <tr><th scope="row">House&shy;keeping</th><td>$2&ndash;5 per day</td><td>$2&ndash;3 per day</td><td>$2&ndash;5 per day</td></tr>
+            <tr><th scope="row">Tip in US dollars?</th><td>Yes</td><td>Yes (it is the official money)</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="compare-note">Full amounts for bars, tours, spas and more are in the table below. Island guides: <a href="/blog-aruba-tipping-guide">Aruba</a> &middot; <a href="/blog-bonaire-tipping-guide">Bonaire</a> &middot; <a href="/blog-curacao-tipping-guide">Cura&ccedil;ao</a></p>
+      </section>
 
       <nav class="jump-nav" aria-label="On this page">
         <span class="jump-label">Jump to</span>

@@ -355,6 +355,81 @@ html body .article-body{min-width:0}
 @media(max-width:600px){.cs-box{flex-direction:column;align-items:flex-start;padding:20px 18px}.cs-box img{width:80px;height:103px}.cs-form select,.cs-form button{flex:1 1 100%}}
 </style>
 <link rel="stylesheet" href="/site-v2.css">
+<style id="guides-v2">
+body.site-v2 .gv-hero{padding-bottom:28px!important}
+.gv-dot{width:8px;height:8px;border-radius:50%;background:#22a06b;box-shadow:0 0 0 3px rgba(34,160,107,.18);display:inline-block}
+.gv-hero h1{font-size:clamp(32px,5vw,50px)!important;max-width:18ch;margin:10px auto 12px!important}
+.gv-tools{max-width:640px;margin:22px auto 0}
+.gv-search{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:0 16px;color:var(--ink-2);box-shadow:0 4px 18px rgba(18,48,58,.07)}
+.gv-search:focus-within{border-color:var(--teal-2);box-shadow:0 0 0 4px rgba(14,124,134,.12)}
+.gv-search input{flex:1;border:0;outline:0;background:transparent;font:inherit;font-size:17px;padding:15px 0;color:var(--ink);min-width:0}
+.gv-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.gv-chips button{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:15px;font-weight:700;padding:10px 16px;border-radius:100px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer}
+.gv-chips button:hover{border-color:#cfc5b4}
+.gv-chips button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.gv-i{width:10px;height:10px;border-radius:50%;display:inline-block;flex-shrink:0}
+.gv-aruba{background:#d9622c}.gv-bonaire{background:#0e8291}.gv-curacao{background:#1d5fa6}
+.gv-main{max-width:1060px;margin:0 auto;padding:clamp(28px,4vw,44px) clamp(14px,3vw,28px) 56px}
+.gv-section{margin:0 0 52px}
+.gv-h2{font-size:clamp(24px,3vw,32px)!important;font-weight:800!important;margin:0 0 6px!important;color:var(--ink)}
+.gv-lead{font-size:16px;color:var(--ink-2);margin:0 0 18px}
+.gv-section > .gv-h2 + .gv-feature{margin-top:16px}
+.gv-feature{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gv-big{position:relative;display:block;border-radius:22px;overflow:hidden;min-height:380px;text-decoration:none;color:#fff;box-shadow:0 10px 30px rgba(18,48,58,.14);transition:transform .2s,box-shadow .2s}
+.gv-big:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(18,48,58,.2)}
+.gv-big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gv-big::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,38,0) 30%,rgba(8,30,38,.55) 58%,rgba(8,30,38,.92) 100%)}
+.gv-big-body{position:absolute;left:0;right:0;bottom:0;padding:20px;z-index:1}
+.gv-big h3{color:#fff!important;font-size:24px!important;font-weight:800!important;line-height:1.2;margin:10px 0 10px!important}
+.gv-facts{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px}
+.gv-facts li{font-size:13.5px;font-weight:700;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);border-radius:100px;padding:5px 11px;color:#fff}
+.gv-go{font-size:15px;font-weight:800;color:#fff}
+.gv-pill{display:inline-block;font-size:13px;font-weight:800;border-radius:100px;padding:5px 12px;background:#fff}
+.gv-p-aruba{color:#b14e1f}.gv-p-bonaire{color:#0b6f7c}.gv-p-curacao{color:#1d5fa6}
+.gv-card .gv-p-aruba{background:#fdf0e9}.gv-card .gv-p-bonaire{background:#e5f4f5}.gv-card .gv-p-curacao{background:#e9f0f9}
+.gv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gv-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(18,48,58,.05);transition:transform .2s,box-shadow .2s}
+.gv-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(18,48,58,.12)}
+.gv-thumb{aspect-ratio:16/9;overflow:hidden;background:var(--teal-soft)}
+.gv-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.gv-card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.gv-card h3{font-size:19px!important;font-weight:800!important;margin:10px 0 6px!important;line-height:1.25;color:var(--ink)}
+.gv-card p{font-size:15px;color:var(--ink-2);margin:0 0 12px;line-height:1.55;flex:1}
+.gv-meta{font-size:14px;font-weight:700;color:var(--teal)}
+.gv-qs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gv-qs a{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;font-size:16px;font-weight:700;color:var(--ink);text-decoration:none;transition:border-color .15s,background .15s}
+.gv-qs a:hover{border-color:var(--teal-2);background:#fbfefe}
+.gv-arrow{margin-left:auto;color:var(--teal);font-weight:800}
+.gv-empty{text-align:center;font-size:17px;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:16px;padding:22px;margin:0 0 40px}
+.gv-empty a{color:var(--teal);font-weight:700}
+.gv-item[hidden],.gv-section[hidden]{display:none!important}
+body.site-v2 .gv-main .cs-box{margin:0 0 52px}
+body.site-v2 .gv-main .bl-section{margin:0 0 52px}
+@media(max-width:900px){.gv-feature,.gv-grid{grid-template-columns:1fr 1fr}.gv-big{min-height:340px}}
+@media(max-width:620px){.gv-feature,.gv-grid,.gv-qs{grid-template-columns:1fr}.gv-big{min-height:270px}.gv-card{flex-direction:row}.gv-thumb{width:112px;aspect-ratio:auto;flex-shrink:0}.gv-card-body{padding:12px 14px}.gv-card h3{font-size:17px!important;margin:8px 0 4px!important}.gv-card p{font-size:14px;margin:0 0 8px}.gv-chips{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-14px;margin-right:-14px;padding:0 14px}.gv-chips::-webkit-scrollbar{display:none}.gv-chips button{flex-shrink:0}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var q=document.getElementById('gvSearch'),f='all',chips=document.querySelectorAll('.gv-chips button');
+  function norm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function run(){
+    var term=norm(q.value).trim(),shown=0;
+    document.querySelectorAll('.gv-item').forEach(function(el){
+      var okI=f==='all'||el.dataset.island===f;
+      var okT=!term||norm(el.dataset.text+' '+el.textContent).indexOf(term)>-1;
+      el.hidden=!(okI&&okT); if(!el.hidden) shown++;
+    });
+    document.querySelectorAll('.gv-section').forEach(function(sec){
+      var items=sec.querySelectorAll('.gv-item'); if(!items.length) return;
+      sec.hidden=!Array.prototype.some.call(items,function(i){return !i.hidden;});
+    });
+    document.getElementById('gvEmpty').hidden=shown>0;
+  }
+  chips.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;chips.forEach(function(x){x.setAttribute('aria-pressed',x===b);});run();});});
+  q.addEventListener('input',run);
+});
+</script>
+
 </head>
 <body class="site-v2">
 
@@ -395,60 +470,111 @@ html body .article-body{min-width:0}
 </nav>
 
 <!-- PAGE HERO -->
-<header class="page-hero">
+<header class="page-hero gv-hero">
   <div class="page-hero-inner">
-    <div class="page-hero-eyebrow">📖 Travel Guides</div>
-    <h1>Tipping Guides for the ABC Islands</h1>
-    <p class="page-hero-sub">In-depth guides for every tipping situation in Aruba, Bonaire and Curaçao. Written for real travellers, updated for 2026.</p>
+    <div class="page-hero-eyebrow"><span class="gv-dot" aria-hidden="true"></span> 9 guides &middot; Updated December 2026</div>
+    <h1>Tipping guides for Aruba, Bonaire &amp; Cura&ccedil;ao</h1>
+    <p class="page-hero-sub">Clear answers for every tipping situation on the islands. Written by a local from Cura&ccedil;ao, checked against official sources.</p>
+    <div class="gv-tools">
+      <label class="sr-only" for="gvSearch">Search the guides</label>
+      <div class="gv-search">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <input id="gvSearch" type="search" placeholder="Search: taxi, dive master, cruise, cash..." autocomplete="off">
+      </div>
+      <div class="gv-chips" role="group" aria-label="Filter by island">
+        <button type="button" data-f="all" aria-pressed="true">All islands</button>
+        <button type="button" data-f="aruba" aria-pressed="false"><span class="gv-i gv-aruba" aria-hidden="true"></span>Aruba</button>
+        <button type="button" data-f="bonaire" aria-pressed="false"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Bonaire</button>
+        <button type="button" data-f="curacao" aria-pressed="false"><span class="gv-i gv-curacao" aria-hidden="true"></span>Cura&ccedil;ao</button>
+      </div>
+    </div>
   </div>
 </header>
 
 <!-- MAIN CONTENT -->
-<main class="blog-main">
+<main class="blog-main gv-main">
 
-  <section class="bl-section">
-    <div class="bl-head">
-      <h2>Island guides</h2>
-      <p>One complete guide per island, checked against official tourism and consumer sources.</p>
-    </div>
-    <div class="bl-grid">
-      <a href="/blog-aruba-tipping-guide" class="bl-card">
-        <div class="bl-thumb"><img src="/images/aruba-palm-beach-800.webp" srcset="/images/aruba-palm-beach-600.webp 600w, /images/aruba-palm-beach-800.webp 800w" sizes="(max-width: 900px) 92vw, 360px" width="800" height="533" alt="Palm Beach, Aruba" loading="eager" decoding="async"><span class="bl-tag tag-aruba">🌴 Aruba</span></div>
-        <div class="bl-body">
-          <h3 class="bl-title">Tipping in Aruba: How Much to Tip</h3>
-          <p class="bl-ex">US-style tipping: restaurants, all-inclusive resorts, fixed-fare taxis and cruise stops.</p>
-          <ul class="bl-chips"><li>Restaurants 15–20%</li><li>Taxi 10–15%</li><li>USD welcome</li></ul>
-          <div class="bl-foot"><span>Updated Dec 2026 &middot; 10 min read</span><span class="bl-read">Read guide &rarr;</span></div>
+  <section class="gv-section" aria-labelledby="gvIslands">
+    <h2 id="gvIslands" class="gv-h2">Start with your island</h2>
+    <div class="gv-feature">
+      <a href="/blog-aruba-tipping-guide" class="gv-big gv-item" data-island="aruba" data-text="aruba tipping guide restaurants all-inclusive resorts taxi cruise housekeeping how much to tip">
+        <img src="/images/aruba-palm-beach-800.webp" srcset="/images/aruba-palm-beach-600.webp 600w, /images/aruba-palm-beach-800.webp 800w" sizes="(max-width: 900px) 92vw, 340px" width="800" height="533" alt="Palm Beach, Aruba" loading="eager" decoding="async">
+        <div class="gv-big-body">
+          <span class="gv-pill gv-p-aruba">Aruba</span>
+          <h3>Tipping in Aruba: how much to tip</h3>
+          <ul class="gv-facts"><li>Restaurants 15&ndash;20%</li><li>Taxi 10&ndash;15%</li><li>Built-in calculator</li></ul>
+          <span class="gv-go">Read guide &middot; 10 min &rarr;</span>
         </div>
       </a>
-      <a href="/blog-bonaire-tipping-guide" class="bl-card">
-        <div class="bl-thumb"><img src="/images/bonaire-aerial-800.webp" srcset="/images/bonaire-aerial-600.webp 600w, /images/bonaire-aerial-800.webp 800w" sizes="(max-width: 900px) 92vw, 360px" width="800" height="533" alt="The coast of Bonaire from above" loading="eager" decoding="async"><span class="bl-tag tag-bonaire">🤿 Bonaire</span></div>
-        <div class="bl-body">
-          <h3 class="bl-title">Do You Tip in Bonaire?</h3>
-          <p class="bl-ex">The diver’s guide: dive masters, shore diving, boat crews and the full-service gas station.</p>
-          <ul class="bl-chips"><li>Restaurants 10–15%</li><li>Dive master $5–10</li><li>USD only</li></ul>
-          <div class="bl-foot"><span>Updated Dec 2026 &middot; 8 min read</span><span class="bl-read">Read guide &rarr;</span></div>
+      <a href="/blog-bonaire-tipping-guide" class="gv-big gv-item" data-island="bonaire" data-text="bonaire tipping guide dive master divers shore diving boat gas station restaurants how much to tip">
+        <img src="/images/bonaire-aerial-800.webp" srcset="/images/bonaire-aerial-600.webp 600w, /images/bonaire-aerial-800.webp 800w" sizes="(max-width: 900px) 92vw, 340px" width="800" height="533" alt="The coast of Bonaire from above" loading="eager" decoding="async">
+        <div class="gv-big-body">
+          <span class="gv-pill gv-p-bonaire">Bonaire</span>
+          <h3>Do you tip in Bonaire?</h3>
+          <ul class="gv-facts"><li>Restaurants 10&ndash;15%</li><li>Dive master $5&ndash;10</li><li>Built-in calculator</li></ul>
+          <span class="gv-go">Read guide &middot; 8 min &rarr;</span>
         </div>
       </a>
-      <a href="/blog-curacao-tipping-guide" class="bl-card">
-        <div class="bl-thumb"><img src="/images/curacao-willemstad-aerial-800.webp" srcset="/images/curacao-willemstad-aerial-600.webp 600w, /images/curacao-willemstad-aerial-800.webp 800w" sizes="(max-width: 900px) 92vw, 360px" width="800" height="533" alt="The Handelskade in Willemstad, Curaçao" loading="eager" decoding="async"><span class="bl-tag tag-curacao">🏛️ Curaçao</span></div>
-        <div class="bl-body">
-          <h3 class="bl-title">Do You Tip in Curaçao?</h3>
-          <p class="bl-ex">What “servicio” on your bill means, when you have already tipped, and taxis without meters.</p>
-          <ul class="bl-chips"><li>Check for servicio</li><li>No charge: 10–15%</li><li>Taxi ~10%</li></ul>
-          <div class="bl-foot"><span>Updated Dec 2026 &middot; 9 min read</span><span class="bl-read">Read guide &rarr;</span></div>
+      <a href="/blog-curacao-tipping-guide" class="gv-big gv-item" data-island="curacao" data-text="curacao tipping guide servicio service charge taxi restaurants willemstad how much to tip">
+        <img src="/images/curacao-willemstad-aerial-800.webp" srcset="/images/curacao-willemstad-aerial-600.webp 600w, /images/curacao-willemstad-aerial-800.webp 800w" sizes="(max-width: 900px) 92vw, 340px" width="800" height="533" alt="The Handelskade in Willemstad, Cura&ccedil;ao" loading="eager" decoding="async">
+        <div class="gv-big-body">
+          <span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span>
+          <h3>Do you tip in Cura&ccedil;ao?</h3>
+          <ul class="gv-facts"><li>Check for servicio</li><li>No charge: 10&ndash;15%</li><li>Built-in calculator</li></ul>
+          <span class="gv-go">Read guide &middot; 9 min &rarr;</span>
         </div>
       </a>
     </div>
   </section>
 
-  <section class="bl-section">
-    <div class="bl-head">
-      <h2>Trip guides per island</h2>
-      <p>Deep dives on the questions visitors ask most: cash, currency and cruise stops.</p>
+  <section class="gv-section" aria-labelledby="gvMore">
+    <h2 id="gvMore" class="gv-h2">Cash, currency and cruise stops</h2>
+    <p class="gv-lead">The questions visitors ask most, one guide per island.</p>
+    <div class="gv-grid">
+      <a href="/blog-aruba-cash-to-bring" class="gv-card gv-item" data-island="aruba" data-text="aruba cash money bring planner budget bills florin atm">
+        <div class="gv-thumb"><img src="/images/aruba-high-rise-hotels-600.webp" width="600" height="400" alt="High-rise hotels along Palm Beach, Aruba" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-aruba">Aruba</span><h3>How much cash to bring to Aruba</h3><p>Free cash planner, example budgets and which bills to bring.</p><span class="gv-meta">8 min read</span></div>
+      </a>
+      <a href="/blog-aruba-cruise-tipping" class="gv-card gv-item" data-island="aruba" data-text="aruba cruise stop ship excursion port taxi day">
+        <div class="gv-thumb"><img src="/images/aruba-cruise-ship-oranjestad-600.webp" width="600" height="400" alt="A cruise ship off Oranjestad, Aruba" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-aruba">Aruba</span><h3>Tipping on an Aruba cruise stop</h3><p>Excursions, taxi fares from the port and how much cash to take off the ship.</p><span class="gv-meta">7 min read</span></div>
+      </a>
+      <a href="/blog-bonaire-cash-to-bring" class="gv-card gv-item" data-island="bonaire" data-text="bonaire cash money bring planner divers entry tax nature fee dollar">
+        <div class="gv-thumb"><img src="/images/bonaire-shore-diving-600.webp" width="600" height="400" alt="Shore diving in Bonaire" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-bonaire">Bonaire</span><h3>How much cash to bring to Bonaire</h3><p>Cash planner for divers, plus the entry tax and the nature fee.</p><span class="gv-meta">8 min read</span></div>
+      </a>
+      <a href="/blog-bonaire-cruise-tipping" class="gv-card gv-item" data-island="bonaire" data-text="bonaire cruise stop ship snorkel dive taxi nature fee day">
+        <div class="gv-thumb"><img src="/images/bonaire-1000-steps-diver-600.webp" width="600" height="400" alt="A diver at 1000 Steps, Bonaire" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-bonaire">Bonaire</span><h3>Tipping on a Bonaire cruise stop</h3><p>Snorkel trips, taxis and the nature fee on a day in port.</p><span class="gv-meta">7 min read</span></div>
+      </a>
+      <a href="/blog-curacao-cash-and-currency" class="gv-card gv-item" data-island="curacao" data-text="curacao cash currency caribbean guilder xcg antillean money atm exchange rate">
+        <div class="gv-thumb"><img src="/images/curacao-queen-emma-bridge-from-ship-600.webp" width="600" height="400" alt="The Queen Emma Bridge in Willemstad, Cura&ccedil;ao" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span><h3>Cura&ccedil;ao currency and cash</h3><p>The new Caribbean guilder explained, with a free cash planner.</p><span class="gv-meta">8 min read</span></div>
+      </a>
+      <a href="/blog-curacao-cruise-tipping" class="gv-card gv-item" data-island="curacao" data-text="curacao cruise stop ship excursion klein curacao taxi servicio day">
+        <div class="gv-thumb"><img src="/images/curacao-rif-fort-cruise-ship-600.webp" width="600" height="400" alt="Rif Fort and a cruise ship in Willemstad, Cura&ccedil;ao" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span><h3>Tipping on a Cura&ccedil;ao cruise stop</h3><p>Excursions, Klein Cura&ccedil;ao trips, taxis and servicio in port.</p><span class="gv-meta">7 min read</span></div>
+      </a>
     </div>
-    <ul class="bl-qs"><li><a href="/blog-aruba-cash-to-bring">How much cash should I bring to Aruba? Free cash planner<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-aruba-cruise-tipping">How much do I tip on an Aruba cruise stop?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-cash-and-currency">What currency does Cura&#231;ao use in 2026? Cash planner<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-cruise-tipping">How much do I tip on a Cura&#231;ao cruise stop?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-cash-to-bring">How much cash do I need on Bonaire? Planner for divers<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-cruise-tipping">Bonaire cruise stop: tips and the nature fee<span aria-hidden="true">&rarr;</span></a></li></ul>
   </section>
+
+  <section class="gv-section" aria-labelledby="gvQs">
+    <h2 id="gvQs" class="gv-h2">Popular questions</h2>
+    <p class="gv-lead">Tap a question to jump straight to the answer.</p>
+    <ul class="gv-qs">
+      <li class="gv-item" data-island="aruba" data-text="all-inclusive resort aruba"><a href="/blog-aruba-tipping-guide#allinclusive"><span class="gv-i gv-aruba" aria-hidden="true"></span>Do you tip at all-inclusive resorts in Aruba?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="aruba" data-text="service charge restaurant aruba"><a href="/blog-aruba-tipping-guide#rule"><span class="gv-i gv-aruba" aria-hidden="true"></span>Is a service charge included in Aruba restaurants?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="aruba" data-text="taxi driver aruba"><a href="/blog-aruba-tipping-guide#taxis"><span class="gv-i gv-aruba" aria-hidden="true"></span>How much do you tip a taxi driver in Aruba?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="bonaire" data-text="dive master diving bonaire"><a href="/blog-bonaire-tipping-guide#divemasters"><span class="gv-i gv-bonaire" aria-hidden="true"></span>How much do you tip a dive master in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="bonaire" data-text="shore diving bonaire"><a href="/blog-bonaire-tipping-guide#shorediving"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Do you tip for shore diving in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="bonaire" data-text="gas station fuel bonaire"><a href="/blog-bonaire-tipping-guide#gasstation"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Why tip at the gas station in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="curacao" data-text="servicio service charge bill curacao"><a href="/blog-curacao-tipping-guide#servicio"><span class="gv-i gv-curacao" aria-hidden="true"></span>What does servicio mean on a Cura&ccedil;ao bill?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="curacao" data-text="taxi driver curacao"><a href="/blog-curacao-tipping-guide#taxis"><span class="gv-i gv-curacao" aria-hidden="true"></span>How much do you tip a taxi driver in Cura&ccedil;ao?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="curacao" data-text="us dollars usd currency curacao"><a href="/blog-curacao-tipping-guide#currency"><span class="gv-i gv-curacao" aria-hidden="true"></span>Can I tip in US dollars in Cura&ccedil;ao?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+  </section>
+
+  <p class="gv-empty" id="gvEmpty" hidden>No guides match that search. Try &ldquo;taxi&rdquo;, &ldquo;dive&rdquo; or &ldquo;cash&rdquo;, or <a href="/">open the tip calculator</a>.</p>
 
   <section class="cs-box" id="cheat-sheet" aria-labelledby="cs-t-b">
       <img src="/images/cheat-sheet-thumb.webp" width="96" height="124" alt="" loading="lazy">
@@ -483,7 +609,7 @@ html body .article-body{min-width:0}
 
   <section class="bl-section">
     <div class="bl-head">
-      <h2>Tipping at a glance</h2>
+      <h2 class="gv-h2">Tipping at a glance</h2>
       <p>The quick version for all three islands. The guides explain the details and exceptions.</p>
     </div>
     <div class="bl-table-wrap">
@@ -492,14 +618,6 @@ html body .article-body{min-width:0}
         <tbody><tr><th scope="row">Restaurant, no service charge</th><td>15–20%</td><td>10–15%</td><td>10–15%</td></tr><tr><th scope="row">Service charge on the bill</th><td>Sometimes (~15%)</td><td>Sometimes</td><td>Often (servicio)</td></tr><tr><th scope="row">Bar drinks</th><td>$1–2 per drink</td><td>$1–2 per drink</td><td>$1–2 per drink</td></tr><tr><th scope="row">Housekeeping</th><td>$2–5 per day</td><td>$2–3 per day</td><td>$2–5 per day</td></tr><tr><th scope="row">Taxi</th><td>10–15%, fixed fares</td><td>Round up or ~10%</td><td>~10%, fixed rates</td></tr><tr><th scope="row">Dive master</th><td>$5–10 per dive</td><td>$5–10 per dive</td><td>$5–10 per dive</td></tr><tr><th scope="row">Currency for tips</th><td>USD or florin</td><td>USD (official)</td><td>USD or guilder</td></tr></tbody>
       </table>
     </div>
-  </section>
-
-  <section class="bl-section">
-    <div class="bl-head">
-      <h2>Popular questions</h2>
-      <p>Jump straight to the answer in the right guide.</p>
-    </div>
-    <ul class="bl-qs"><li><a href="/blog-aruba-tipping-guide#allinclusive">Do you tip at all-inclusive resorts in Aruba?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-aruba-tipping-guide#rule">Is a service charge included in Aruba restaurants?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-aruba-tipping-guide#cruise">How do you tip on a cruise stop in Aruba?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-tipping-guide#divemasters">How much do you tip a dive master in Bonaire?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-tipping-guide#shorediving">Do you tip for shore diving in Bonaire?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-bonaire-tipping-guide#gasstation">Why tip at the gas station in Bonaire?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-tipping-guide#servicio">What does servicio mean on a Curaçao bill?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-tipping-guide#taxis">How much do you tip a taxi driver in Curaçao?<span aria-hidden="true">&rarr;</span></a></li><li><a href="/blog-curacao-tipping-guide#currency">Can I tip in US dollars in Curaçao?<span aria-hidden="true">&rarr;</span></a></li></ul>
   </section>
 
   <!-- BOTTOM CTA -->

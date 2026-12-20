@@ -1,7 +1,7 @@
 // ABC Tipping Guide — Service Worker
 // Caches all pages and assets for full offline support
 
-const CACHE_NAME = 'abc-tipping-v19';
+const CACHE_NAME = 'abc-tipping-v20';
 
 const PAGES_TO_CACHE = [
   '/',
@@ -19,6 +19,7 @@ const PAGES_TO_CACHE = [
   '/install.js',
   '/signup.js',
   '/mini-calc.js',
+  '/site-v2.css',
   '/images/cheat-sheet-thumb.webp',
   '/favicon.svg',
   '/favicon-192.png',

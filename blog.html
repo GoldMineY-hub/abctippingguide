@@ -407,6 +407,26 @@ body.site-v2 .gv-main .cs-box{margin:0 0 52px}
 body.site-v2 .gv-main .bl-section{margin:0 0 52px}
 @media(max-width:900px){.gv-feature,.gv-grid{grid-template-columns:1fr 1fr}.gv-big{min-height:340px}}
 @media(max-width:620px){.gv-feature,.gv-grid,.gv-qs{grid-template-columns:1fr}.gv-big{min-height:270px}.gv-card{flex-direction:row}.gv-thumb{width:112px;aspect-ratio:auto;flex-shrink:0}.gv-card-body{padding:12px 14px}.gv-card h3{font-size:17px!important;margin:8px 0 4px!important}.gv-card p{font-size:14px;margin:0 0 8px}.gv-chips{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-14px;margin-right:-14px;padding:0 14px}.gv-chips::-webkit-scrollbar{display:none}.gv-chips button{flex-shrink:0}}
+/* alignment fixes */
+.gv-big-body{display:flex;flex-direction:column;align-items:flex-start}
+.gv-big h3{min-height:2.4em;display:flex;align-items:flex-end}
+.gv-facts{flex-direction:column;align-items:flex-start;flex-wrap:nowrap}
+.gv-facts li{white-space:nowrap;max-width:100%}
+.gv-wide{grid-column:1/-1;flex-direction:row}
+.gv-wide .gv-thumb{width:46%;aspect-ratio:auto;min-height:220px;flex-shrink:0}
+.gv-wide .gv-card-body{justify-content:center;padding:24px 28px}
+.gv-wide h3{font-size:24px!important}
+.gv-wide p{flex:0 0 auto}
+body.site-v2 .bl-table thead th a{color:inherit!important;text-decoration:none;font-weight:800}
+body.site-v2 .bl-table thead th:nth-child(2){color:#b14e1f!important}
+body.site-v2 .bl-table thead th:nth-child(3){color:#0b6f7c!important}
+body.site-v2 .bl-table thead th:nth-child(4){color:#1d5fa6!important}
+body.site-v2 .bl-table thead th{font-size:15px!important;text-transform:none!important}
+body.site-v2 .bl-table tbody th{background:var(--sand)!important}
+body.site-v2 .bl-table tbody td{background:#fff!important}
+@media(max-width:900px){.gv-feature{grid-template-columns:1fr}.gv-big{min-height:260px}.gv-big h3{min-height:0}}
+@media(max-width:620px){.gv-wide{flex-direction:row}.gv-wide .gv-thumb{width:112px;min-height:0}.gv-wide .gv-card-body{padding:12px 14px}.gv-wide h3{font-size:17px!important}.gv-wide p{font-size:14px}}
+@media(max-width:620px){body.site-v2 .bl-table{min-width:0!important;table-layout:fixed;font-size:13.5px!important}body.site-v2 .bl-table th,body.site-v2 .bl-table td{padding:9px 5px!important;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:normal;vertical-align:top}body.site-v2 .bl-table tbody th{width:30%;font-size:13px!important}body.site-v2 .bl-table thead th{font-size:13px!important}}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
@@ -502,7 +522,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="gv-big-body">
           <span class="gv-pill gv-p-aruba">Aruba</span>
           <h3>Tipping in Aruba: how much to tip</h3>
-          <ul class="gv-facts"><li>Restaurants 15&ndash;20%</li><li>Taxi 10&ndash;15%</li><li>Built-in calculator</li></ul>
+          <ul class="gv-facts"><li>Restaurants 15&ndash;20%</li><li>Taxi 10&ndash;15%</li></ul>
           <span class="gv-go">Read guide &middot; 10 min &rarr;</span>
         </div>
       </a>
@@ -511,7 +531,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="gv-big-body">
           <span class="gv-pill gv-p-bonaire">Bonaire</span>
           <h3>Do you tip in Bonaire?</h3>
-          <ul class="gv-facts"><li>Restaurants 10&ndash;15%</li><li>Dive master $5&ndash;10</li><li>Built-in calculator</li></ul>
+          <ul class="gv-facts"><li>Restaurants 10&ndash;15%</li><li>Dive master $5&ndash;10</li></ul>
           <span class="gv-go">Read guide &middot; 8 min &rarr;</span>
         </div>
       </a>
@@ -520,7 +540,7 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="gv-big-body">
           <span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span>
           <h3>Do you tip in Cura&ccedil;ao?</h3>
-          <ul class="gv-facts"><li>Check for servicio</li><li>No charge: 10&ndash;15%</li><li>Built-in calculator</li></ul>
+          <ul class="gv-facts"><li>Check for servicio</li><li>No charge: 10&ndash;15%</li></ul>
           <span class="gv-go">Read guide &middot; 9 min &rarr;</span>
         </div>
       </a>
@@ -531,6 +551,10 @@ document.addEventListener('DOMContentLoaded',function(){
     <h2 id="gvMore" class="gv-h2">Diving, cash and cruise stops</h2>
     <p class="gv-lead">Deep dives on the questions visitors ask most.</p>
     <div class="gv-grid">
+      <a href="/blog-bonaire-dive-master-tipping" class="gv-card gv-wide gv-item" data-island="bonaire" data-text="bonaire dive master diving divers boat shore diving course instructor tip planner">
+        <div class="gv-thumb"><img src="/images/bonaire-shore-diving-600.webp" width="600" height="400" alt="Shore diving on Bonaire" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-bonaire">Bonaire</span><h3>How much to tip a dive master in Bonaire</h3><p>Boat dives, shore diving, courses, owner-run dive shops and a free dive tip planner that works out how much cash to bring.</p><span class="gv-meta">New &middot; 6 min read</span></div>
+      </a>
       <a href="/blog-aruba-cash-to-bring" class="gv-card gv-item" data-island="aruba" data-text="aruba cash money bring planner budget bills florin atm">
         <div class="gv-thumb"><img src="/images/aruba-high-rise-hotels-600.webp" width="600" height="400" alt="High-rise hotels along Palm Beach, Aruba" loading="lazy" decoding="async"></div>
         <div class="gv-card-body"><span class="gv-pill gv-p-aruba">Aruba</span><h3>How much cash to bring to Aruba</h3><p>Free cash planner, example budgets and which bills to bring.</p><span class="gv-meta">8 min read</span></div>
@@ -538,10 +562,6 @@ document.addEventListener('DOMContentLoaded',function(){
       <a href="/blog-aruba-cruise-tipping" class="gv-card gv-item" data-island="aruba" data-text="aruba cruise stop ship excursion port taxi day">
         <div class="gv-thumb"><img src="/images/aruba-cruise-ship-oranjestad-600.webp" width="600" height="400" alt="A cruise ship off Oranjestad, Aruba" loading="lazy" decoding="async"></div>
         <div class="gv-card-body"><span class="gv-pill gv-p-aruba">Aruba</span><h3>Tipping on an Aruba cruise stop</h3><p>Excursions, taxi fares from the port and how much cash to take off the ship.</p><span class="gv-meta">7 min read</span></div>
-      </a>
-      <a href="/blog-bonaire-dive-master-tipping" class="gv-card gv-item" data-island="bonaire" data-text="bonaire dive master diving divers boat shore diving course instructor tip planner">
-        <div class="gv-thumb"><img src="/images/bonaire-shore-diving-600.webp" width="600" height="400" alt="Shore diving on Bonaire" loading="lazy" decoding="async"></div>
-        <div class="gv-card-body"><span class="gv-pill gv-p-bonaire">Bonaire</span><h3>How much to tip a dive master in Bonaire</h3><p>Boat dives, shore diving, courses and a free dive tip planner.</p><span class="gv-meta">6 min read</span></div>
       </a>
       <a href="/blog-bonaire-cash-to-bring" class="gv-card gv-item" data-island="bonaire" data-text="bonaire cash money bring planner divers entry tax nature fee dollar">
         <div class="gv-thumb"><img src="/images/bonaire-aerial-600.webp" width="600" height="400" alt="The coast of Bonaire from above" loading="lazy" decoding="async"></div>
@@ -569,6 +589,7 @@ document.addEventListener('DOMContentLoaded',function(){
       <li class="gv-item" data-island="aruba" data-text="all-inclusive resort aruba"><a href="/blog-aruba-tipping-guide#allinclusive"><span class="gv-i gv-aruba" aria-hidden="true"></span>Do you tip at all-inclusive resorts in Aruba?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="aruba" data-text="service charge restaurant aruba"><a href="/blog-aruba-tipping-guide#rule"><span class="gv-i gv-aruba" aria-hidden="true"></span>Is a service charge included in Aruba restaurants?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="aruba" data-text="taxi driver aruba"><a href="/blog-aruba-tipping-guide#taxis"><span class="gv-i gv-aruba" aria-hidden="true"></span>How much do you tip a taxi driver in Aruba?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="aruba" data-text="cruise stop ship aruba excursion"><a href="/blog-aruba-cruise-tipping"><span class="gv-i gv-aruba" aria-hidden="true"></span>How much do you tip on an Aruba cruise stop?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="bonaire" data-text="dive master diving bonaire"><a href="/blog-bonaire-dive-master-tipping"><span class="gv-i gv-bonaire" aria-hidden="true"></span>How much do you tip a dive master in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="bonaire" data-text="shore diving bonaire"><a href="/blog-bonaire-tipping-guide#shorediving"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Do you tip for shore diving in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="bonaire" data-text="gas station fuel bonaire"><a href="/blog-bonaire-tipping-guide#gasstation"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Why tip at the gas station in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
@@ -618,8 +639,8 @@ document.addEventListener('DOMContentLoaded',function(){
     </div>
     <div class="bl-table-wrap">
       <table class="bl-table">
-        <thead><tr><th scope="col"><span class="sr">Situation</span></th><th scope="col"><a href="/blog-aruba-tipping-guide">🌴 Aruba</a></th><th scope="col"><a href="/blog-bonaire-tipping-guide">🤿 Bonaire</a></th><th scope="col"><a href="/blog-curacao-tipping-guide">🏛️ Curaçao</a></th></tr></thead>
-        <tbody><tr><th scope="row">Restaurant, no service charge</th><td>15–20%</td><td>10–15%</td><td>10–15%</td></tr><tr><th scope="row">Service charge on the bill</th><td>Sometimes (~15%)</td><td>Sometimes</td><td>Often (servicio)</td></tr><tr><th scope="row">Bar drinks</th><td>$1–2 per drink</td><td>$1–2 per drink</td><td>$1–2 per drink</td></tr><tr><th scope="row">Housekeeping</th><td>$2–5 per day</td><td>$2–3 per day</td><td>$2–5 per day</td></tr><tr><th scope="row">Taxi</th><td>10–15%, fixed fares</td><td>Round up or ~10%</td><td>~10%, fixed rates</td></tr><tr><th scope="row">Dive master</th><td>$5–10 per dive</td><td>$5–10 per dive</td><td>$5–10 per dive</td></tr><tr><th scope="row">Currency for tips</th><td>USD or florin</td><td>USD (official)</td><td>USD or guilder</td></tr></tbody>
+        <thead><tr><th scope="col"><span class="sr">Situation</span></th><th scope="col"><a href="/blog-aruba-tipping-guide">Aruba</a></th><th scope="col"><a href="/blog-bonaire-tipping-guide">Bonaire</a></th><th scope="col"><a href="/blog-curacao-tipping-guide">Curaçao</a></th></tr></thead>
+        <tbody><tr><th scope="row">Restaurant, no service charge</th><td>15–20%</td><td>10–15%</td><td>10–15%</td></tr><tr><th scope="row">Service charge on the bill</th><td>Sometimes (~15%)</td><td>Sometimes</td><td>Often (servicio)</td></tr><tr><th scope="row">Bar drinks</th><td>$1–2 per drink</td><td>$1–2 per drink</td><td>$1–2 per drink</td></tr><tr><th scope="row">House&shy;keeping</th><td>$2–5 per day</td><td>$2–3 per day</td><td>$2–5 per day</td></tr><tr><th scope="row">Taxi</th><td>10–15%, fixed fares</td><td>Round up or ~10%</td><td>~10%, fixed rates</td></tr><tr><th scope="row">Dive master</th><td>$5–10 per dive</td><td>$5–10 per dive</td><td>$5–10 per dive</td></tr><tr><th scope="row">Currency for tips</th><td>USD or florin</td><td>USD (official)</td><td>USD or guilder</td></tr></tbody>
       </table>
     </div>
   </section>

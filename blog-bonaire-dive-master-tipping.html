@@ -410,7 +410,7 @@ html body .article-body{min-width:0}
 .dp{border:2px solid #0e8291;border-radius:18px;background:#fff;padding:20px;margin:24px 0;box-shadow:0 6px 24px rgba(18,48,58,.08)}
 html body .dp p.dp-title{font-size:22px!important;font-weight:800;color:#12303a;margin:0 0 4px;line-height:1.25}
 html body .dp p.dp-sub{font-size:15px!important;color:#3d5560;margin:0 0 16px}
-.dp-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px 14px;margin-bottom:16px}
+.dp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px;margin-bottom:16px}
 .dp-f{display:flex;flex-direction:column;gap:6px;justify-content:flex-end}
 .dp-f>span{font-size:14px;font-weight:800;color:#12303a;line-height:1.3}
 .dp-f input{font:inherit;font-size:20px;font-weight:800;color:#12303a;border:2px solid #e6ded0;border-radius:12px;padding:9px 12px;background:#faf6ef;width:100%;-moz-appearance:textfield;appearance:textfield}
@@ -425,7 +425,7 @@ html body .dp p.dp-sub{font-size:15px!important;color:#3d5560;margin:0 0 16px}
 .dp-lines{list-style:none;padding:0;margin:0 0 8px}
 html body .dp .dp-lines li{font-size:15px!important;color:#fff!important;padding:3px 0;display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(255,255,255,.14);line-height:1.5}
 html body .dp p.dp-note{font-size:14px!important;color:rgba(255,255,255,.9)!important;margin:6px 0 0}
-@media(max-width:640px){.dp-grid{grid-template-columns:1fr 1fr}.dp{padding:16px}.dp-total{font-size:36px}}
+@media(max-width:640px){.dp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dp{padding:16px}.dp-total{font-size:36px}}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',function(){

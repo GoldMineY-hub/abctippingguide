@@ -35,8 +35,6 @@
 <meta name="twitter:title" content="ABC Islands Tipping Guide 2026">
 <meta name="twitter:description" content="Calculate tips instantly for Aruba, Bonaire and Curaçao.">
 
-<!-- Preconnect to votes Worker -->
-<link rel="preconnect" href="https://abc-votes.sahadataly.workers.dev">
 
 <!-- Schema.org structured data -->
 <script type="application/ld+json">
@@ -1219,9 +1217,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Pre-fetch vote counts after page load
-  window.addEventListener('load', () => { setTimeout(fetchAllVotes, 300); });
-
   // Init cookie bar
   initCookieBar();
 
@@ -1361,10 +1356,6 @@ function selectIsland(id) {
 
   });
 
-  // Fetch votes completely off the critical path
-  setTimeout(() => {
-    fetchVotes(id).then(() => updateVoteDisplay(id));
-  }, 600);
 }
 
 // ── QUICK REFERENCE ───────────────────────────────────────────────────────────
@@ -1493,23 +1484,8 @@ function renderGuide(data) {
   // Append inline feedback row (only on All tab)
   if (state.activeCategory === 'All') {
     const islandKey = data.name.toLowerCase();
-    const stats     = votesCache[islandKey] || {};
-    const votes     = stats.votes || 0;
-    const monthly   = stats.votesThisMonth || 0;
-    const lastVote  = stats.lastVote ? timeAgo(stats.lastVote) : null;
     const hasVoted  = localStorage.getItem(`voted_${islandKey}`) === '1';
     const formUrl   = `${GOOGLE_FORM_URL}?usp=pp_url&entry.island=${encodeURIComponent(data.name)}`;
-
-    // Build the social proof string
-    let proofHtml = '';
-    if (votes > 0) {
-      let proof = `<strong>${votes}</strong> traveller${votes !== 1 ? 's' : ''} confirmed`;
-      if (monthly > 0) proof += ` &nbsp;·&nbsp; <strong>${monthly}</strong> this month`;
-      if (lastVote)    proof += ` &nbsp;·&nbsp; last verified ${lastVote}`;
-      proofHtml = `<div class="feedback-proof" id="feedbackProof_${islandKey}">${proof}</div>`;
-    } else {
-      proofHtml = `<div class="feedback-proof" id="feedbackProof_${islandKey}" style="display:none"></div>`;
-    }
 
     const feedbackRow = document.createElement('tr');
     feedbackRow.className = 'table-feedback-row';
@@ -1529,7 +1505,6 @@ function renderGuide(data) {
             <a href="${formUrl}" target="_blank" rel="noopener" class="feedback-suggest-btn">✏️ Suggest a change</a>
           </div>
         </div>
-        ${proofHtml}
       </td>`;
     body.appendChild(feedbackRow);
   }
@@ -1547,45 +1522,11 @@ async function handleVote(islandKey) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ island: islandKey }),
     });
-    const data = await res.json();
-
-    // Update cache with fresh stats
-    votesCache[islandKey] = {
-      votes:          data.votes || 0,
-      votesThisMonth: data.votesThisMonth || 0,
-      votesLastMonth: data.votesLastMonth || 0,
-      lastVote:       data.lastVote || null,
-    };
-
-    // Update proof line in DOM
-    const proofEl = document.getElementById(`feedbackProof_${islandKey}`);
-    if (proofEl && data.votes > 0) {
-      let proof = `<strong>${data.votes}</strong> traveller${data.votes !== 1 ? 's' : ''} confirmed`;
-      if (data.votesThisMonth > 0) proof += ` &nbsp;·&nbsp; <strong>${data.votesThisMonth}</strong> this month`;
-      if (data.lastVote) proof += ` &nbsp;·&nbsp; last verified ${timeAgo(data.lastVote)}`;
-      proofEl.innerHTML = proof;
-      proofEl.style.display = '';
-    }
   } catch (e) {
     // Silent fail — button already updated
   }
 }
 
-// Update only the vote proof line — no full table re-render
-function updateVoteDisplay(islandKey) {
-  const stats   = votesCache[islandKey] || {};
-  const votes   = stats.votes || 0;
-  const monthly = stats.votesThisMonth || 0;
-  const lastVote = stats.lastVote ? timeAgo(stats.lastVote) : null;
-  const proofEl = document.getElementById(`feedbackProof_${islandKey}`);
-  if (!proofEl || votes === 0) return;
-
-  let proof = `<strong>${votes}</strong> traveller${votes !== 1 ? 's' : ''} confirmed`;
-  if (monthly > 0) proof += ` &nbsp;·&nbsp; <strong>${monthly}</strong> this month`;
-  if (lastVote)    proof += ` &nbsp;·&nbsp; last verified ${lastVote}`;
-  proofEl.innerHTML = proof;
-  proofEl.style.display = '';
-}
 function timeAgo(isoString) {
   const diff = Date.now() - new Date(isoString).getTime();
   const mins  = Math.floor(diff / 60000);

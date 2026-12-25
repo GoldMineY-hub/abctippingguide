@@ -205,8 +205,11 @@
     { "@type": "Article", "name": "How Much Cash to Bring to Bonaire (2026)", "url": "https://abctippingguide.com/blog-bonaire-cash-to-bring" },
     { "@type": "Article", "name": "Bonaire Cruise Stop Tipping Guide (2026)", "url": "https://abctippingguide.com/blog-bonaire-cruise-tipping" },
     { "@type": "Article", "name": "Curaçao Tipping Guide (2026)", "url": "https://abctippingguide.com/blog-curacao-tipping-guide" },
-    { "@type": "Article", "name": "Curaçao Currency & Cash (2026)", "url": "https://abctippingguide.com/blog-curacao-cash-and-currency" },
-    { "@type": "Article", "name": "Curaçao Cruise Stop Tipping Guide (2026)", "url": "https://abctippingguide.com/blog-curacao-cruise-tipping" }
+    { "@type": "Article", "name": "How Much Cash to Bring to Curaçao (2026)", "url": "https://abctippingguide.com/blog-curacao-cash-and-currency" },
+    { "@type": "Article", "name": "Curaçao Cruise Stop Tipping Guide (2026)", "url": "https://abctippingguide.com/blog-curacao-cruise-tipping" },
+    { "@type": "Article", "name": "Can You Use US Dollars in Aruba? (2026)", "url": "https://abctippingguide.com/blog-aruba-us-dollars" },
+    { "@type": "Article", "name": "ATMs in Aruba, Bonaire & Curaçao (2026)", "url": "https://abctippingguide.com/blog-abc-islands-atms" },
+    { "@type": "Article", "name": "Curaçao Currency 2026: The Caribbean Guilder (XCG)", "url": "https://abctippingguide.com/blog-curacao-caribbean-guilder" }
   ]
 }
 </script>
@@ -435,7 +438,7 @@ document.addEventListener('DOMContentLoaded',function(){
   function run(){
     var term=norm(q.value).trim(),shown=0;
     document.querySelectorAll('.gv-item').forEach(function(el){
-      var okI=f==='all'||el.dataset.island===f;
+      var okI=f==='all'||el.dataset.island===f||el.dataset.island==='all';
       var okT=!term||norm(el.dataset.text+' '+el.textContent).indexOf(term)>-1;
       el.hidden=!(okI&&okT); if(!el.hidden) shown++;
     });
@@ -571,13 +574,25 @@ document.addEventListener('DOMContentLoaded',function(){
         <div class="gv-thumb"><img src="/images/bonaire-1000-steps-diver-600.webp" width="600" height="400" alt="A diver at 1000 Steps, Bonaire" loading="lazy" decoding="async"></div>
         <div class="gv-card-body"><span class="gv-pill gv-p-bonaire">Bonaire</span><h3>Tipping on a Bonaire cruise stop</h3><p>Snorkel trips, taxis and the nature fee on a day in port.</p><span class="gv-meta">7 min read</span></div>
       </a>
-      <a href="/blog-curacao-cash-and-currency" class="gv-card gv-item" data-island="curacao" data-text="curacao cash currency caribbean guilder xcg antillean money atm exchange rate">
+      <a href="/blog-curacao-cash-and-currency" class="gv-card gv-item" data-island="curacao" data-text="curacao cash money bring planner budget bills dollars atm">
         <div class="gv-thumb"><img src="/images/curacao-queen-emma-bridge-from-ship-600.webp" width="600" height="400" alt="The Queen Emma Bridge in Willemstad, Cura&ccedil;ao" loading="lazy" decoding="async"></div>
-        <div class="gv-card-body"><span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span><h3>Cura&ccedil;ao currency and cash</h3><p>The new Caribbean guilder explained, with a free cash planner.</p><span class="gv-meta">8 min read</span></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span><h3>How much cash to bring to Cura&ccedil;ao</h3><p>Free cash planner, example budgets and which bills to bring.</p><span class="gv-meta">8 min read</span></div>
       </a>
       <a href="/blog-curacao-cruise-tipping" class="gv-card gv-item" data-island="curacao" data-text="curacao cruise stop ship excursion klein curacao taxi servicio day">
         <div class="gv-thumb"><img src="/images/curacao-rif-fort-cruise-ship-600.webp" width="600" height="400" alt="Rif Fort and a cruise ship in Willemstad, Cura&ccedil;ao" loading="lazy" decoding="async"></div>
         <div class="gv-card-body"><span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span><h3>Tipping on a Cura&ccedil;ao cruise stop</h3><p>Excursions, Klein Cura&ccedil;ao trips, taxis and servicio in port.</p><span class="gv-meta">7 min read</span></div>
+      </a>
+      <a href="/blog-aruba-us-dollars" class="gv-card gv-item" data-island="aruba" data-text="aruba us dollars usd florin awg currency exchange rate change euros">
+        <div class="gv-thumb"><img src="/images/aruba-palm-beach-600.webp" width="600" height="400" alt="Palm Beach, Aruba" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-aruba">Aruba</span><h3>Can you use US dollars in Aruba?</h3><p>The florin, the 1.79 rate, change in florins and which bills to bring.</p><span class="gv-meta">New &middot; 6 min read</span></div>
+      </a>
+      <a href="/blog-abc-islands-atms" class="gv-card gv-item" data-island="all" data-text="atm atms cash machine fees card conversion aruba bonaire curacao withdraw">
+        <div class="gv-thumb"><img src="/images/bonaire-aerial-600.webp" width="600" height="400" alt="The coast of Bonaire from above" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill" style="background:#eef2f5;color:#374151">All 3 islands</span><h3>ATMs and card fees on the ABC islands</h3><p>Which currency ATMs give, what they charge and the conversion trap.</p><span class="gv-meta">New &middot; 6 min read</span></div>
+      </a>
+      <a href="/blog-curacao-caribbean-guilder" class="gv-card gv-item" data-island="curacao" data-text="curacao currency caribbean guilder xcg antillean ang old notes exchange rate">
+        <div class="gv-thumb"><img src="/images/curacao-willemstad-aerial-600.webp" width="600" height="400" alt="Punda, Willemstad, seen from the water" loading="lazy" decoding="async"></div>
+        <div class="gv-card-body"><span class="gv-pill gv-p-curacao">Cura&ccedil;ao</span><h3>Cura&ccedil;ao currency: the Caribbean guilder</h3><p>The XCG explained, conversions and what to do with old guilder notes.</p><span class="gv-meta">New &middot; 6 min read</span></div>
       </a>
     </div>
   </section>
@@ -590,12 +605,14 @@ document.addEventListener('DOMContentLoaded',function(){
       <li class="gv-item" data-island="aruba" data-text="service charge restaurant aruba"><a href="/blog-aruba-tipping-guide#rule"><span class="gv-i gv-aruba" aria-hidden="true"></span>Is a service charge included in Aruba restaurants?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="aruba" data-text="taxi driver aruba"><a href="/blog-aruba-tipping-guide#taxis"><span class="gv-i gv-aruba" aria-hidden="true"></span>How much do you tip a taxi driver in Aruba?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="aruba" data-text="cruise stop ship aruba excursion"><a href="/blog-aruba-cruise-tipping"><span class="gv-i gv-aruba" aria-hidden="true"></span>How much do you tip on an Aruba cruise stop?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="aruba" data-text="us dollars usd currency florin aruba"><a href="/blog-aruba-us-dollars"><span class="gv-i gv-aruba" aria-hidden="true"></span>Can you use US dollars in Aruba?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="bonaire" data-text="dive master diving bonaire"><a href="/blog-bonaire-dive-master-tipping"><span class="gv-i gv-bonaire" aria-hidden="true"></span>How much do you tip a dive master in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="bonaire" data-text="shore diving bonaire"><a href="/blog-bonaire-tipping-guide#shorediving"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Do you tip for shore diving in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="bonaire" data-text="gas station fuel bonaire"><a href="/blog-bonaire-tipping-guide#gasstation"><span class="gv-i gv-bonaire" aria-hidden="true"></span>Why tip at the gas station in Bonaire?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="curacao" data-text="servicio service charge bill curacao"><a href="/blog-curacao-tipping-guide#servicio"><span class="gv-i gv-curacao" aria-hidden="true"></span>What does servicio mean on a Cura&ccedil;ao bill?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="curacao" data-text="taxi driver curacao"><a href="/blog-curacao-tipping-guide#taxis"><span class="gv-i gv-curacao" aria-hidden="true"></span>How much do you tip a taxi driver in Cura&ccedil;ao?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
       <li class="gv-item" data-island="curacao" data-text="us dollars usd currency curacao"><a href="/blog-curacao-tipping-guide#currency"><span class="gv-i gv-curacao" aria-hidden="true"></span>Can I tip in US dollars in Cura&ccedil;ao?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li class="gv-item" data-island="curacao" data-text="old antillean guilder notes ang exchange curacao"><a href="/blog-curacao-caribbean-guilder#old-notes"><span class="gv-i gv-curacao" aria-hidden="true"></span>Can I still use old Antillean guilders in Cura&ccedil;ao?<span class="gv-arrow" aria-hidden="true">&rarr;</span></a></li>
     </ul>
   </section>
 
